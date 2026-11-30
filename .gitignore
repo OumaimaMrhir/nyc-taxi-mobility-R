@@ -1,0 +1,6 @@
+data/
+data_test/
+outputs_test/
+figures_test/
+.Rhistory
+.RData
