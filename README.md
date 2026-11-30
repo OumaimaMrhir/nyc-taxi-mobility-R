@@ -186,6 +186,3 @@ Note : les résultats du mode test viennent de données inventées et ne doivent
 - L'entropie des destinations dépend du volume de trajets.
 - Les zones inconnues (identifiants 264 et 265) sont exclues.
 
-## 👥 Auteurs
-
-Oumaima Mrhir, Master 2 IDEAL, Université de Lorraine, Metz.
