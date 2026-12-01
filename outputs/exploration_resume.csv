@@ -1,0 +1,16 @@
+indicateur,valeur
+Nombre de trajets,3724889
+Premier depart,2026-01-01 00:57:29
+Dernier depart,2026-02-01 01:45:01
+Departs hors janvier 2026,8992
+Arrivee avant ou egale au depart,45070
+Distance <= 0,125738
+Distance mediane (miles),1.81
+Distance p99 (miles),19.54
+Distance max (miles),269097.48
+Duree mediane (min),13.4
+Duree p99 (min),71.4
+Duree max (min),7507.9
+Zones de depart distinctes,262
+Departs en zones 264/265,5930
+Zones dans la table de correspondance,265

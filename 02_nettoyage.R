@@ -24,7 +24,7 @@ regles <- list(
        critere = "pickup, dropoff, distance, zones non manquants",
        garder = function(x) complete.cases(x[, cols_utiles])),
   list(nom = "Periode etudiee",
-       critere = "depart entre le 01/01/2025 et le 31/01/2025",
+       critere = "depart entre le 01/01/2026 et le 31/01/2026",
        garder = function(x) x$tpep_pickup_datetime >= DEBUT & x$tpep_pickup_datetime < FIN),
   list(nom = "Coherence temporelle",
        critere = "arrivee strictement apres le depart",

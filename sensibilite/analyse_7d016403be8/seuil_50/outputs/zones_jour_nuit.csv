@@ -1,0 +1,217 @@
+PULocationID,zone,borough,service_zone,cluster_jour,cluster_nuit,change,prob_max_jour,prob_max_nuit,MSS,rang_MSS,variable_principale,contribution_principale_pct,diff_trajets_par_heure,diff_duree_moyenne_min,diff_taux_trajets_longs,diff_diversite_destinations
+3,Allerton/Pelham Gardens,Bronx,Boro Zone,1,4,TRUE,0.9844,0.9979,3.1481,4,duree_moyenne_min,52.6,-0.2777,-2.283,-0.8162,-1.9887
+4,Alphabet City,Manhattan,Yellow Zone,3,5,TRUE,0.9013,0.786,0.4231,206,trajets_par_heure,49.6,0.2979,-0.2704,-0.0541,-0.1192
+7,Astoria,Queens,Boro Zone,3,3,FALSE,0.9936,0.9603,0.5821,183,duree_moyenne_min,58.6,-0.1617,-0.4458,0.3226,0.0996
+10,Baisley Park,Queens,Boro Zone,1,4,TRUE,0.9993,0.618,1.3472,96,duree_moyenne_min,90.2,-0.3488,-1.2797,0.2359,0.0025
+11,Bath Beach,Brooklyn,Boro Zone,4,4,FALSE,0.9998,0.9658,2.4299,20,duree_moyenne_min,67.1,-0.2254,-1.9898,-0.9483,-0.9976
+12,Battery Park,Manhattan,Yellow Zone,2,4,TRUE,0.9959,0.7756,0.9571,123,diversite_destinations,69.3,-0.3955,0.1122,0.3345,0.797
+13,Battery Park City,Manhattan,Yellow Zone,3,3,FALSE,1,1,0.5151,199,diversite_destinations,70,-0.1057,-0.1897,-0.1799,0.4311
+14,Bay Ridge,Brooklyn,Boro Zone,1,4,TRUE,0.9976,0.5406,1.3157,98,duree_moyenne_min,84.7,-0.4074,-1.2111,-0.0167,-0.3132
+16,Bayside,Queens,Boro Zone,4,4,FALSE,0.7505,0.9891,2.3322,25,duree_moyenne_min,73.8,-0.1063,-2.0038,-0.6384,-1.0026
+17,Bedford,Brooklyn,Boro Zone,1,1,FALSE,0.9891,0.7338,0.8538,135,duree_moyenne_min,82.5,-0.2189,-0.7755,-0.1201,-0.2552
+18,Bedford Park,Bronx,Boro Zone,1,4,TRUE,0.9999,0.9846,2.5843,14,duree_moyenne_min,50,-0.3749,-1.8281,-1.1386,-1.3781
+19,Bellerose,Queens,Boro Zone,4,4,FALSE,0.9397,0.9959,1.8434,69,duree_moyenne_min,52.6,-0.1802,-1.3374,-0.0635,-1.2542
+20,Belmont,Bronx,Boro Zone,1,4,TRUE,0.8996,0.9447,2.8215,9,duree_moyenne_min,73.3,-0.2513,-2.415,-0.8748,-1.1402
+21,Bensonhurst East,Brooklyn,Boro Zone,1,4,TRUE,0.9892,0.9836,2.8966,8,diversite_destinations,54.3,-0.3857,-1.7425,-0.806,-2.1345
+22,Bensonhurst West,Brooklyn,Boro Zone,1,4,TRUE,0.9995,0.9501,3.2605,2,diversite_destinations,45.7,-0.3949,-2.0525,-1.1831,-2.2051
+24,Bloomingdale,Manhattan,Yellow Zone,5,3,TRUE,0.8529,0.9995,0.6024,178,diversite_destinations,44.9,-0.3521,-0.1142,0.2507,0.4038
+25,Boerum Hill,Brooklyn,Boro Zone,1,3,TRUE,0.9857,0.5867,0.9778,121,duree_moyenne_min,88.1,0.1105,-0.9176,-0.2175,-0.2334
+26,Borough Park,Brooklyn,Boro Zone,1,2,TRUE,0.8948,0.8905,2.0851,45,diversite_destinations,56.5,-0.3346,-1.2273,-0.5242,-1.5667
+28,Briarwood/Jamaica Hills,Queens,Boro Zone,1,4,TRUE,0.9942,0.9247,1.6023,84,duree_moyenne_min,55.8,-0.2883,-1.1971,-0.3894,-0.9486
+29,Brighton Beach,Brooklyn,Boro Zone,1,4,TRUE,0.9968,0.9953,2.9925,6,diversite_destinations,51.9,-0.3735,-1.7103,-1.116,-2.1552
+32,Bronxdale,Bronx,Boro Zone,1,4,TRUE,0.982,0.998,2.0854,44,diversite_destinations,44.5,-0.2934,-1.3635,-0.6839,-1.3914
+33,Brooklyn Heights,Brooklyn,Boro Zone,1,3,TRUE,0.9298,0.6101,0.628,176,duree_moyenne_min,84.7,-0.0846,-0.578,-0.1922,0.1272
+34,Brooklyn Navy Yard,Brooklyn,Boro Zone,4,3,TRUE,0.8148,0.569,0.9465,125,diversite_destinations,81.3,0.1574,-0.3442,0.1545,0.8536
+35,Brownsville,Brooklyn,Boro Zone,1,1,FALSE,0.9956,0.9751,1.3221,97,duree_moyenne_min,45,-0.609,-0.8867,-0.0176,-0.7684
+36,Bushwick North,Brooklyn,Boro Zone,1,3,TRUE,0.987,0.9758,0.7096,157,duree_moyenne_min,58.4,0.4194,-0.5425,0.1562,0.0947
+37,Bushwick South,Brooklyn,Boro Zone,1,3,TRUE,0.9765,0.9677,0.7249,153,duree_moyenne_min,91.9,0.0927,-0.6949,0.0362,-0.1808
+38,Cambria Heights,Queens,Boro Zone,1,4,TRUE,0.9918,1,2.4633,19,diversite_destinations,72.1,-0.257,-1.2719,0.0886,-2.0919
+39,Canarsie,Brooklyn,Boro Zone,2,2,FALSE,0.9392,0.7682,1.5116,89,duree_moyenne_min,50,-0.7373,-1.0686,-0.3252,-0.7026
+40,Carroll Gardens,Brooklyn,Boro Zone,1,3,TRUE,0.5464,0.6413,0.6429,170,diversite_destinations,69.8,-0.0294,-0.3355,-0.1068,0.5372
+41,Central Harlem,Manhattan,Boro Zone,3,3,FALSE,1,1,0.534,196,duree_moyenne_min,51.8,-0.3126,-0.3844,0.0081,-0.1992
+42,Central Harlem North,Manhattan,Boro Zone,3,3,FALSE,0.7081,0.9885,0.8651,132,duree_moyenne_min,59.7,-0.4101,-0.6686,-0.102,-0.3503
+43,Central Park,Manhattan,Yellow Zone,5,5,FALSE,0.9987,0.9836,0.5406,194,trajets_par_heure,63.7,-0.4316,-0.1053,-0.0257,0.3069
+45,Chinatown,Manhattan,Yellow Zone,3,3,FALSE,0.9965,0.9998,0.5395,195,duree_moyenne_min,88.9,0.129,-0.5087,-0.0536,-0.113
+47,Claremont/Bathgate,Bronx,Boro Zone,1,4,TRUE,0.9965,0.8034,1.8981,62,duree_moyenne_min,73.8,-0.3904,-1.6309,-0.5034,-0.7328
+48,Clinton East,Manhattan,Yellow Zone,5,5,FALSE,0.9965,0.9913,0.5518,192,diversite_destinations,83.1,0.1891,-0.0939,0.0824,0.5031
+49,Clinton Hill,Brooklyn,Boro Zone,1,1,FALSE,0.9833,0.8268,0.9114,129,duree_moyenne_min,56.4,-0.1639,-0.6843,-0.1748,-0.5522
+50,Clinton West,Manhattan,Yellow Zone,5,5,FALSE,0.9728,0.8767,0.4825,203,diversite_destinations,74.5,-0.2102,-0.0846,0.0891,0.4166
+51,Co-Op City,Bronx,Boro Zone,1,4,TRUE,1,0.8802,2.2402,31,duree_moyenne_min,74.9,-0.4239,-1.9391,-0.9055,-0.5085
+52,Cobble Hill,Brooklyn,Boro Zone,1,3,TRUE,0.8802,0.6223,0.5939,179,duree_moyenne_min,54,-0.1296,-0.4366,-0.1722,0.3401
+53,College Point,Queens,Boro Zone,4,4,FALSE,0.9986,0.984,0.8886,130,duree_moyenne_min,64.2,-0.042,-0.712,0.0347,0.5288
+54,Columbia Street,Brooklyn,Boro Zone,4,3,TRUE,0.962,0.6131,0.721,154,diversite_destinations,74.4,-0.0637,-0.343,0.1055,0.622
+55,Coney Island,Brooklyn,Boro Zone,1,4,TRUE,1,0.9769,2.0306,50,duree_moyenne_min,47.7,-0.56,-1.402,-0.2978,-1.3248
+56,Corona,Queens,Boro Zone,1,4,TRUE,0.9857,0.9013,2.1492,37,diversite_destinations,39.7,-0.3065,-1.2145,-1.1025,-1.3545
+60,Crotona Park East,Bronx,Boro Zone,1,4,TRUE,0.925,0.9816,1.8614,66,diversite_destinations,46.8,-0.3117,-1.1887,-0.5773,-1.2733
+61,Crown Heights North,Brooklyn,Boro Zone,1,1,FALSE,0.8503,0.9029,0.8178,138,duree_moyenne_min,80.5,-0.3525,-0.7338,-0.0324,-0.0705
+62,Crown Heights South,Brooklyn,Boro Zone,1,1,FALSE,0.9965,0.8156,1.1284,108,duree_moyenne_min,72.6,-0.4041,-0.9614,-0.3394,-0.2654
+63,Cypress Hills,Brooklyn,Boro Zone,1,4,TRUE,0.9951,0.9328,1.9038,61,diversite_destinations,57.6,-0.4967,-1.0718,-0.3747,-1.4452
+64,Douglaston,Queens,Boro Zone,4,4,FALSE,1,0.946,2.1262,40,duree_moyenne_min,84.6,-0.0031,-1.9559,-0.7469,-0.3706
+65,Downtown Brooklyn/MetroTech,Brooklyn,Boro Zone,1,1,FALSE,0.882,0.5213,0.5182,198,duree_moyenne_min,75.3,-0.056,-0.4496,-0.1391,-0.2095
+66,DUMBO/Vinegar Hill,Brooklyn,Boro Zone,3,3,FALSE,0.9862,0.8721,0.7708,147,diversite_destinations,87.1,0.0838,-0.0582,0.2573,0.7194
+67,Dyker Heights,Brooklyn,Boro Zone,4,4,FALSE,0.9907,0.9925,1.4456,93,duree_moyenne_min,82.3,-0.1802,-1.3118,-0.3127,-0.4885
+68,East Chelsea,Manhattan,Yellow Zone,5,5,FALSE,0.9304,0.9939,0.4721,204,diversite_destinations,87,0.0737,-0.1482,0.041,0.4403
+69,East Concourse/Concourse Village,Bronx,Boro Zone,1,4,TRUE,0.9992,0.6027,1.2718,99,duree_moyenne_min,62.6,-0.5343,-1.0059,-0.413,-0.3868
+70,East Elmhurst,Queens,Boro Zone,2,2,FALSE,1,1,0.9838,120,duree_moyenne_min,79.6,-0.0825,-0.878,-0.09,0.4267
+71,East Flatbush/Farragut,Brooklyn,Boro Zone,1,4,TRUE,0.9973,0.5457,1.6816,79,diversite_destinations,49.3,-0.5844,-1.0246,-0.2043,-1.1811
+72,East Flatbush/Remsen Village,Brooklyn,Boro Zone,1,1,FALSE,0.915,0.7655,1.1539,104,duree_moyenne_min,44.1,-0.6295,-0.7662,0.1493,-0.571
+74,East Harlem North,Manhattan,Boro Zone,3,3,FALSE,0.9999,0.9999,0.6323,174,duree_moyenne_min,58.2,-0.3905,-0.4826,-0.0703,-0.0977
+75,East Harlem South,Manhattan,Boro Zone,3,3,FALSE,1,0.9998,0.5581,190,trajets_par_heure,65.6,-0.452,-0.3038,0.0059,0.1218
+76,East New York,Brooklyn,Boro Zone,2,2,FALSE,0.9851,0.9507,1.9317,57,duree_moyenne_min,43.7,-0.6822,-1.277,-0.4745,-1.1874
+77,East New York/Pennsylvania Avenue,Brooklyn,Boro Zone,1,4,TRUE,0.9995,0.9182,1.5229,88,duree_moyenne_min,49,-0.5069,-1.0666,-0.2832,-0.919
+78,East Tremont,Bronx,Boro Zone,1,4,TRUE,0.9998,0.7706,2.0044,53,duree_moyenne_min,60.5,-0.4436,-1.5589,-0.7358,-0.9215
+79,East Village,Manhattan,Yellow Zone,5,5,FALSE,0.9929,0.9989,0.6537,168,trajets_par_heure,82.1,0.5925,-0.0951,0.0387,0.2564
+80,East Williamsburg,Brooklyn,Boro Zone,1,3,TRUE,0.949,0.9984,0.8667,131,duree_moyenne_min,53.7,0.4111,-0.6349,-0.005,-0.4232
+81,Eastchester,Bronx,Boro Zone,1,4,TRUE,0.9959,0.9996,1.7861,72,duree_moyenne_min,63.8,-0.3237,-1.4266,-0.2512,-0.9935
+82,Elmhurst,Queens,Boro Zone,1,3,TRUE,0.947,0.9904,1.4373,94,duree_moyenne_min,41.8,0.1292,-0.929,-0.605,-0.9056
+83,Elmhurst/Maspeth,Queens,Boro Zone,3,4,TRUE,0.625,0.67,0.5686,187,duree_moyenne_min,49.6,-0.1377,-0.4004,0.0213,-0.3789
+85,Erasmus,Brooklyn,Boro Zone,1,1,FALSE,0.9976,0.7477,1.2023,101,duree_moyenne_min,64,-0.3273,-0.9621,-0.112,-0.6326
+86,Far Rockaway,Queens,Boro Zone,1,4,TRUE,1,0.9942,2.0372,48,diversite_destinations,49.4,-0.5138,-1.3546,-0.0324,-1.4319
+87,Financial District North,Manhattan,Yellow Zone,3,3,FALSE,1,1,0.4058,207,duree_moyenne_min,58,0.2601,-0.3091,0.0093,-0.0373
+88,Financial District South,Manhattan,Yellow Zone,3,3,FALSE,0.9974,0.9999,0.4852,202,duree_moyenne_min,85.4,0.1777,-0.4483,-0.0094,0.0529
+89,Flatbush/Ditmas Park,Brooklyn,Boro Zone,1,1,FALSE,0.9866,0.9386,1.1968,102,duree_moyenne_min,78.3,-0.497,-1.0593,-0.1908,-0.1641
+90,Flatiron,Manhattan,Yellow Zone,5,5,FALSE,0.995,0.9958,0.5778,185,diversite_destinations,93.6,0.1312,-0.0404,0.0509,0.559
+91,Flatlands,Brooklyn,Boro Zone,1,1,FALSE,0.9943,0.7425,1.3896,95,duree_moyenne_min,61.6,-0.6247,-1.0906,-0.1419,-0.5753
+92,Flushing,Queens,Boro Zone,1,3,TRUE,0.9842,0.6327,2.6484,11,duree_moyenne_min,68.1,-0.0088,-2.1847,-1.2,-0.8949
+93,Flushing Meadows-Corona Park,Queens,Boro Zone,4,4,FALSE,0.9982,0.9691,0.5876,181,duree_moyenne_min,76.9,0.0047,-0.5153,0.1442,0.2427
+94,Fordham South,Bronx,Boro Zone,1,4,TRUE,0.9577,0.9362,2.6162,12,duree_moyenne_min,58.9,-0.2815,-2.0071,-1.1136,-1.2235
+95,Forest Hills,Queens,Boro Zone,1,3,TRUE,0.9758,0.9224,1.7335,75,duree_moyenne_min,50.3,-0.1785,-1.2294,-0.9823,-0.7048
+97,Fort Greene,Brooklyn,Boro Zone,1,3,TRUE,0.9867,0.7061,0.7134,156,duree_moyenne_min,92.9,0.0414,-0.6875,-0.0054,-0.1859
+98,Fresh Meadows,Queens,Boro Zone,1,4,TRUE,0.8076,0.9946,2.0285,51,duree_moyenne_min,65.3,-0.1051,-1.6398,-0.2147,-1.1699
+100,Garment District,Manhattan,Yellow Zone,5,5,FALSE,0.9887,0.9844,0.8587,133,diversite_destinations,99,-0.0502,-0.0474,0.0506,0.8544
+101,Glen Oaks,Queens,Boro Zone,4,4,FALSE,1,0.9979,1.1085,110,duree_moyenne_min,97.7,-0.0936,-1.0956,-0.0022,-0.1403
+102,Glendale,Queens,Boro Zone,4,4,FALSE,0.5057,0.9487,2.0376,47,diversite_destinations,59.4,-0.2387,-1.0468,-0.7295,-1.5706
+106,Gowanus,Brooklyn,Boro Zone,1,3,TRUE,0.5815,0.5052,0.8489,137,duree_moyenne_min,84,0.0167,-0.7782,-0.2424,-0.2366
+107,Gramercy,Manhattan,Yellow Zone,5,5,FALSE,0.9953,0.9959,0.3222,214,diversite_destinations,72.5,0.0716,-0.1503,-0.0284,0.2744
+108,Gravesend,Brooklyn,Boro Zone,1,4,TRUE,0.9838,0.9986,2.3751,21,diversite_destinations,54.1,-0.3822,-1.5027,-0.4278,-1.7475
+112,Greenpoint,Brooklyn,Boro Zone,1,3,TRUE,0.9623,0.991,0.568,188,duree_moyenne_min,44.7,0.3423,-0.3799,-0.0619,-0.2394
+113,Greenwich Village North,Manhattan,Yellow Zone,5,5,FALSE,0.9764,0.9909,0.6375,171,diversite_destinations,92.8,0.1482,-0.0534,0.0669,0.6141
+114,Greenwich Village South,Manhattan,Yellow Zone,5,5,FALSE,0.9381,0.9969,0.9448,126,trajets_par_heure,73.7,0.8111,-0.1007,0.0543,0.4709
+116,Hamilton Heights,Manhattan,Boro Zone,3,3,FALSE,0.5958,0.9924,0.7871,146,duree_moyenne_min,46,-0.3482,-0.5338,-0.3897,-0.2482
+117,Hammels/Arverne,Queens,Boro Zone,1,4,TRUE,1,1,1.9104,59,diversite_destinations,72.2,-0.536,-0.8368,0.1589,-1.6238
+119,Highbridge,Bronx,Boro Zone,1,4,TRUE,0.9989,0.9403,1.7864,71,duree_moyenne_min,47.1,-0.5083,-1.2255,-0.7872,-0.9007
+121,Hillcrest/Pomonok,Queens,Boro Zone,1,4,TRUE,0.9355,0.9883,1.8335,70,duree_moyenne_min,50.6,-0.3071,-1.3048,-0.4946,-1.149
+122,Hollis,Queens,Boro Zone,1,4,TRUE,0.6155,0.9964,2.1876,35,diversite_destinations,63,-0.3267,-1.1834,-0.5119,-1.7368
+123,Homecrest,Brooklyn,Boro Zone,1,4,TRUE,0.9951,0.9615,2.515,15,diversite_destinations,52.9,-0.3748,-1.6094,-0.4952,-1.83
+124,Howard Beach,Queens,Boro Zone,4,4,FALSE,0.8645,0.9931,1.1451,105,duree_moyenne_min,97.7,-0.1046,-1.1317,-0.1274,0.0583
+125,Hudson Sq,Manhattan,Yellow Zone,5,5,FALSE,0.9222,0.9268,0.6502,169,diversite_destinations,93.1,0.0776,-0.132,0.0753,0.6274
+126,Hunts Point,Bronx,Boro Zone,1,4,TRUE,0.7673,0.9786,2.3546,23,duree_moyenne_min,48.5,-0.2625,-1.6399,-0.7402,-1.4959
+127,Inwood,Manhattan,Boro Zone,2,2,FALSE,0.9996,0.9853,1.1881,103,duree_moyenne_min,54.9,-0.2349,-0.8806,-0.5874,-0.4858
+128,Inwood Hill Park,Manhattan,Boro Zone,4,4,FALSE,1,0.9937,1.7607,73,duree_moyenne_min,90,-0.0157,-1.6702,-0.5212,-0.196
+129,Jackson Heights,Queens,Boro Zone,3,3,FALSE,0.8217,0.9188,0.7876,145,duree_moyenne_min,82.7,-0.0658,-0.7164,-0.123,-0.2959
+130,Jamaica,Queens,Boro Zone,1,3,TRUE,0.9932,0.8534,1.7379,74,duree_moyenne_min,73.9,0.0235,-1.494,-0.4532,-0.7631
+131,Jamaica Estates,Queens,Boro Zone,1,4,TRUE,0.8981,0.9909,1.7032,77,diversite_destinations,54.3,-0.3492,-1.0393,-0.3506,-1.2554
+132,JFK Airport,Queens,Airports,2,2,FALSE,1,1,1.0007,118,duree_moyenne_min,95.7,0.1211,-0.9791,-0.0419,0.162
+133,Kensington,Brooklyn,Boro Zone,1,4,TRUE,0.994,0.9559,0.9636,122,duree_moyenne_min,46.2,-0.3347,-0.6549,-0.0329,-0.6217
+134,Kew Gardens,Queens,Boro Zone,1,4,TRUE,0.9773,0.9374,1.9458,54,diversite_destinations,55.5,-0.2727,-1.1814,-0.4631,-1.4497
+135,Kew Gardens Hills,Queens,Boro Zone,1,4,TRUE,0.8065,0.986,1.8566,67,diversite_destinations,48.3,-0.3211,-1.2216,-0.433,-1.29
+136,Kingsbridge Heights,Bronx,Boro Zone,1,4,TRUE,0.9917,0.9711,2.5046,16,duree_moyenne_min,48.7,-0.3322,-1.7472,-1.3413,-1.1449
+137,Kips Bay,Manhattan,Yellow Zone,5,5,FALSE,0.799,0.989,0.3287,213,duree_moyenne_min,67.4,-0.0378,-0.2699,-0.0764,-0.1672
+138,LaGuardia Airport,Queens,Airports,2,2,FALSE,1,1,1.141,106,duree_moyenne_min,60.4,-0.0012,-0.8866,-0.1231,0.7076
+139,Laurelton,Queens,Boro Zone,1,4,TRUE,0.9889,0.9997,2.3393,24,duree_moyenne_min,62.7,-0.3458,-1.8527,-0.7593,-1.1591
+140,Lenox Hill East,Manhattan,Yellow Zone,5,5,FALSE,0.9788,0.9886,0.6336,173,diversite_destinations,47.1,-0.4249,-0.1779,0.0164,0.4347
+141,Lenox Hill West,Manhattan,Yellow Zone,5,5,FALSE,0.9996,0.9969,0.6654,163,diversite_destinations,85.7,-0.2331,-0.0954,-0.0023,0.6158
+142,Lincoln Square East,Manhattan,Yellow Zone,5,5,FALSE,0.9996,0.9991,0.6316,175,diversite_destinations,98.7,0.0179,-0.0558,0.0431,0.6273
+143,Lincoln Square West,Manhattan,Yellow Zone,5,5,FALSE,0.9974,0.9872,0.6588,167,trajets_par_heure,49.4,-0.463,-0.057,0.0981,0.4548
+144,Little Italy/NoLiTa,Manhattan,Yellow Zone,5,5,FALSE,0.7995,0.9939,0.5658,189,trajets_par_heure,58.6,0.4331,-0.2528,0.0345,0.2597
+145,Long Island City/Hunters Point,Queens,Boro Zone,3,3,FALSE,0.9187,0.9718,0.5822,182,duree_moyenne_min,56.6,0.1571,-0.438,-0.0927,0.3374
+146,Long Island City/Queens Plaza,Queens,Boro Zone,3,1,TRUE,0.6513,0.5432,0.3539,210,duree_moyenne_min,72.3,-0.1841,-0.3009,0.0282,-0.0087
+147,Longwood,Bronx,Boro Zone,1,4,TRUE,0.8908,0.9679,2.6141,13,duree_moyenne_min,43.5,-0.2932,-1.7238,-1.0742,-1.6193
+148,Lower East Side,Manhattan,Yellow Zone,3,5,TRUE,0.5373,0.9517,0.7981,143,trajets_par_heure,91.4,0.7629,-0.2334,-0.0164,-0.0142
+149,Madison,Brooklyn,Boro Zone,1,4,TRUE,0.9381,0.9016,3.1807,3,diversite_destinations,52.4,-0.3769,-1.9093,-1.0154,-2.3017
+150,Manhattan Beach,Brooklyn,Boro Zone,4,4,FALSE,0.9731,0.9937,2.137,39,duree_moyenne_min,69.4,-0.1597,-1.7804,-0.4782,-1.069
+151,Manhattan Valley,Manhattan,Yellow Zone,5,5,FALSE,0.9944,0.689,0.5489,193,trajets_par_heure,68.6,-0.4548,-0.1177,0.1192,0.2577
+152,Manhattanville,Manhattan,Boro Zone,3,3,FALSE,0.9905,0.9907,0.8167,139,diversite_destinations,37.7,-0.29,-0.4449,-0.3654,-0.5014
+153,Marble Hill,Manhattan,Boro Zone,4,4,FALSE,0.8878,0.9898,2.1416,38,duree_moyenne_min,54,-0.1363,-1.5741,-0.6796,-1.2761
+155,Marine Park/Mill Basin,Brooklyn,Boro Zone,1,4,TRUE,0.9969,0.7274,2.4753,17,duree_moyenne_min,51.6,-0.3263,-1.7777,-0.6191,-1.574
+157,Maspeth,Queens,Boro Zone,1,4,TRUE,0.4977,0.5028,0.6375,172,diversite_destinations,55.9,-0.1626,-0.3662,0.1366,0.4767
+158,Meatpacking/West Village West,Manhattan,Yellow Zone,5,5,FALSE,0.9692,0.9922,0.7023,159,diversite_destinations,65.9,0.3878,-0.132,0.0172,0.5701
+159,Melrose South,Bronx,Boro Zone,1,4,TRUE,0.999,0.6402,1.5083,90,duree_moyenne_min,65.4,-0.4122,-1.2198,-0.4789,-0.6225
+160,Middle Village,Queens,Boro Zone,1,4,TRUE,0.5552,0.9757,1.9453,56,diversite_destinations,45.3,-0.2082,-0.9926,-1.0205,-1.3093
+161,Midtown Center,Manhattan,Yellow Zone,5,5,FALSE,0.9913,0.9985,0.5795,184,diversite_destinations,87.6,0.0595,-0.1616,-0.1095,0.5424
+162,Midtown East,Manhattan,Yellow Zone,5,5,FALSE,0.9975,0.9983,0.4457,205,diversite_destinations,89.3,-0.0362,-0.1223,-0.07,0.4213
+163,Midtown North,Manhattan,Yellow Zone,5,5,FALSE,0.996,0.9983,0.5544,191,diversite_destinations,89.8,0.0241,-0.1338,-0.1134,0.5254
+164,Midtown South,Manhattan,Yellow Zone,5,5,FALSE,0.994,0.997,0.7402,151,diversite_destinations,91.5,0.1796,-0.1152,-0.032,0.7081
+165,Midwood,Brooklyn,Boro Zone,1,4,TRUE,0.9987,0.984,1.8527,68,duree_moyenne_min,56.6,-0.5076,-1.3944,-0.2795,-1.0734
+166,Morningside Heights,Manhattan,Boro Zone,3,3,FALSE,0.9999,1,0.3009,215,trajets_par_heure,44.1,-0.1998,-0.1932,0.07,0.0917
+167,Morrisania/Melrose,Bronx,Boro Zone,1,4,TRUE,0.9997,0.832,1.6721,80,duree_moyenne_min,66.9,-0.4673,-1.368,-0.6063,-0.5818
+168,Mott Haven/Port Morris,Bronx,Boro Zone,1,3,TRUE,0.9919,0.6273,1.0906,111,duree_moyenne_min,82.8,-0.2767,-0.9921,-0.2322,-0.2732
+169,Mount Hope,Bronx,Boro Zone,1,4,TRUE,0.9984,0.9746,1.8936,63,duree_moyenne_min,44.8,-0.3713,-1.2671,-0.662,-1.185
+170,Murray Hill,Manhattan,Yellow Zone,5,5,FALSE,0.9939,0.9974,0.3819,209,diversite_destinations,67.5,-0.1236,-0.1732,-0.0456,0.3138
+171,Murray Hill-Queens,Queens,Boro Zone,4,4,FALSE,0.9986,0.9896,1.9204,58,duree_moyenne_min,55.6,-0.1229,-1.4322,-0.4438,-1.1936
+173,North Corona,Queens,Boro Zone,4,4,FALSE,0.9668,0.8682,1.6567,81,duree_moyenne_min,39.8,-0.0163,-1.0453,-0.7712,-1.028
+174,Norwood,Bronx,Boro Zone,1,4,TRUE,0.9959,0.9927,2.2677,28,duree_moyenne_min,47.9,-0.3226,-1.5691,-0.8508,-1.3609
+177,Ocean Hill,Brooklyn,Boro Zone,1,1,FALSE,0.9966,0.9512,1.1281,109,duree_moyenne_min,63.6,-0.5055,-0.8996,-0.1373,-0.4348
+178,Ocean Parkway South,Brooklyn,Boro Zone,4,4,FALSE,0.9886,0.8064,3.073,5,diversite_destinations,59.4,-0.2472,-1.7895,-0.7579,-2.3676
+179,Old Astoria,Queens,Boro Zone,1,3,TRUE,0.7778,0.7017,0.6923,160,duree_moyenne_min,63.7,-0.3545,-0.5523,0.2199,-0.0102
+180,Ozone Park,Queens,Boro Zone,4,4,FALSE,0.9317,0.9462,1.6979,78,diversite_destinations,50,-0.1075,-1.144,-0.3491,-1.2002
+181,Park Slope,Brooklyn,Boro Zone,1,3,TRUE,0.9936,0.6536,0.7598,149,duree_moyenne_min,93.9,0.1696,-0.7361,0.046,0.0668
+182,Parkchester,Bronx,Boro Zone,1,4,TRUE,1,0.9952,1.8682,64,diversite_destinations,58.6,-0.6024,-1.004,-0.2719,-1.4302
+183,Pelham Bay,Bronx,Boro Zone,4,4,FALSE,0.7008,0.9979,2.2059,32,duree_moyenne_min,51.7,-0.1228,-1.5857,-0.5029,-1.4434
+185,Pelham Parkway,Bronx,Boro Zone,1,4,TRUE,0.9832,0.996,2.3625,22,duree_moyenne_min,52.4,-0.3115,-1.7103,-0.8713,-1.3417
+186,Penn Station/Madison Sq West,Manhattan,Yellow Zone,5,5,FALSE,0.9878,0.9918,0.804,141,diversite_destinations,95.2,-0.1457,-0.0237,0.0957,0.7845
+188,Prospect-Lefferts Gardens,Brooklyn,Boro Zone,1,1,FALSE,0.9791,0.9662,1.204,100,duree_moyenne_min,67.9,-0.4987,-0.9919,-0.265,-0.3831
+189,Prospect Heights,Brooklyn,Boro Zone,1,1,FALSE,0.9824,0.7671,0.7355,152,duree_moyenne_min,89.6,0.0183,-0.6962,-0.1718,-0.1623
+190,Prospect Park,Brooklyn,Boro Zone,4,4,FALSE,0.5909,0.9105,1.492,92,duree_moyenne_min,58,-0.0836,-1.1361,-0.4862,-0.8318
+191,Queens Village,Queens,Boro Zone,1,4,TRUE,0.9999,0.9986,1.6367,82,duree_moyenne_min,49.5,-0.4382,-1.1518,-0.1553,-1.0658
+192,Queensboro Hill,Queens,Boro Zone,4,4,FALSE,0.8251,0.9838,2.2527,30,diversite_destinations,67.2,-0.1192,-1.0496,-0.7397,-1.8471
+193,Queensbridge/Ravenswood,Queens,Boro Zone,1,3,TRUE,0.9338,0.5397,0.7995,142,duree_moyenne_min,43,-0.39,-0.524,-0.0077,-0.4609
+195,Red Hook,Brooklyn,Boro Zone,1,4,TRUE,0.9909,0.6016,1.0181,117,taux_trajets_longs,43.5,-0.2841,-0.6306,-0.6714,-0.3276
+196,Rego Park,Queens,Boro Zone,1,4,TRUE,0.9673,0.8479,2.2028,33,diversite_destinations,34.5,-0.2041,-1.2889,-1.2145,-1.294
+197,Richmond Hill,Queens,Boro Zone,1,2,TRUE,0.9138,0.7671,2.2991,26,diversite_destinations,47.6,-0.4488,-1.4717,-0.6353,-1.5859
+198,Ridgewood,Queens,Boro Zone,1,3,TRUE,0.9704,0.7395,0.6911,161,duree_moyenne_min,70.3,-0.1157,-0.5794,-0.1754,-0.3127
+200,Riverdale/North Riverdale/Fieldston,Bronx,Boro Zone,4,4,FALSE,0.9963,0.9959,2.0355,49,duree_moyenne_min,62.2,-0.2176,-1.6054,-0.8702,-0.8725
+201,Rockaway Park,Queens,Boro Zone,1,4,TRUE,0.9972,1,3.7608,1,diversite_destinations,49.9,-0.1526,-2.5353,-0.7997,-2.6558
+202,Roosevelt Island,Manhattan,Boro Zone,1,4,TRUE,0.7362,0.7662,0.9381,127,duree_moyenne_min,95.6,-0.1464,-0.9171,-0.1311,-0.0186
+203,Rosedale,Queens,Boro Zone,1,4,TRUE,0.9978,0.9999,2.7268,10,duree_moyenne_min,70.7,-0.2089,-2.2921,-0.685,-1.2918
+205,Saint Albans,Queens,Boro Zone,1,4,TRUE,1,0.995,2.1112,43,duree_moyenne_min,57.6,-0.5818,-1.6019,-0.4928,-1.1446
+208,Schuylerville/Edgewater Park,Bronx,Boro Zone,1,4,TRUE,0.712,0.9858,2.0201,52,duree_moyenne_min,69.9,-0.2564,-1.689,-0.8543,-0.6577
+209,Seaport,Manhattan,Yellow Zone,3,3,FALSE,0.9903,0.9998,0.7154,155,duree_moyenne_min,60.7,0.296,-0.5575,-0.1676,-0.2918
+210,Sheepshead Bay,Brooklyn,Boro Zone,1,4,TRUE,1,0.9756,2.9716,7,duree_moyenne_min,51.2,-0.4131,-2.1256,-0.6283,-1.9357
+211,SoHo,Manhattan,Yellow Zone,5,5,FALSE,0.8234,0.9872,0.5705,186,diversite_destinations,68.7,0.2522,-0.1739,0.0904,0.4727
+212,Soundview/Bruckner,Bronx,Boro Zone,1,4,TRUE,0.9731,0.9855,1.8657,65,diversite_destinations,49.9,-0.3217,-0.904,-0.9066,-1.3184
+213,Soundview/Castle Hill,Bronx,Boro Zone,1,4,TRUE,0.9996,0.9629,2.1985,34,duree_moyenne_min,53.3,-0.5741,-1.6047,-0.8636,-1.0876
+215,South Jamaica,Queens,Boro Zone,1,4,TRUE,0.9983,0.9378,1.0868,112,duree_moyenne_min,72.7,-0.4077,-0.9265,0.068,-0.3899
+216,South Ozone Park,Queens,Boro Zone,2,2,FALSE,0.9986,0.7215,0.9468,124,duree_moyenne_min,73.9,-0.3241,-0.8142,-0.0095,-0.3585
+217,South Williamsburg,Brooklyn,Boro Zone,4,4,FALSE,0.6323,0.9405,1.5825,86,diversite_destinations,65.5,-0.0784,-0.9182,-0.1239,-1.2805
+218,Springfield Gardens North,Queens,Boro Zone,1,4,TRUE,1,0.9999,2.0637,46,diversite_destinations,55.1,-0.4594,-1.2718,-0.2911,-1.5316
+219,Springfield Gardens South,Queens,Boro Zone,1,4,TRUE,0.9639,0.9829,1.6102,83,duree_moyenne_min,90.8,-0.1892,-1.5342,0.0264,-0.4497
+220,Spuyten Duyvil/Kingsbridge,Bronx,Boro Zone,1,4,TRUE,0.9866,0.98740000000000006,1.9455,55,duree_moyenne_min,53.3,-0.2936,-1.42,-0.8149,-1.009
+222,Starrett City,Brooklyn,Boro Zone,1,4,TRUE,1,0.9984,2.4642,18,diversite_destinations,50.2,-0.5508,-1.577,-0.481,-1.7466
+223,Steinway,Queens,Boro Zone,3,2,TRUE,0.7769,0.4666,0.6609,166,duree_moyenne_min,81.7,-0.1312,-0.5973,0.186,0.1681
+224,Stuy Town/Peter Cooper Village,Manhattan,Yellow Zone,5,5,FALSE,0.8908,0.7768,0.2774,216,diversite_destinations,47.3,-0.1674,-0.1024,0.0449,0.1909
+225,Stuyvesant Heights,Brooklyn,Boro Zone,1,1,FALSE,0.9855,0.9582,1.03,115,duree_moyenne_min,69.8,-0.3329,-0.8604,-0.1889,-0.4171
+226,Sunnyside,Queens,Boro Zone,3,3,FALSE,0.9955,0.9311,0.6773,162,diversite_destinations,63.5,-0.1591,-0.3672,0.0867,0.5396
+227,Sunset Park East,Brooklyn,Boro Zone,1,4,TRUE,0.9809,0.9735,1.4959,91,duree_moyenne_min,68,-0.3055,-1.2333,-0.112,-0.7815
+228,Sunset Park West,Brooklyn,Boro Zone,1,1,FALSE,0.9985,0.8559,1.0395,114,duree_moyenne_min,76.6,-0.1109,-0.9098,-0.2922,-0.3937
+229,Sutton Place/Turtle Bay North,Manhattan,Yellow Zone,5,5,FALSE,0.9985,0.9937,0.7877,144,diversite_destinations,92.3,-0.1613,-0.1479,0.0012,0.7567
+230,Times Sq/Theatre District,Manhattan,Yellow Zone,3,5,TRUE,1,0.9978,0.856,134,diversite_destinations,66.6,0.2138,-0.2781,-0.3489,0.6985
+231,TriBeCa/Civic Center,Manhattan,Yellow Zone,3,3,FALSE,0.9998,0.9977,0.3852,208,duree_moyenne_min,50.4,0.1218,-0.2735,0.0388,0.2392
+232,Two Bridges/Seward Park,Manhattan,Yellow Zone,3,3,FALSE,0.9998,0.9999,0.3336,212,duree_moyenne_min,93.4,-0.0204,-0.3224,0.0153,-0.0819
+233,UN/Turtle Bay South,Manhattan,Yellow Zone,5,5,FALSE,0.9553,0.9869,0.3391,211,trajets_par_heure,35.8,-0.2028,-0.1765,-0.1119,0.1737
+234,Union Sq,Manhattan,Yellow Zone,5,5,FALSE,0.9943,0.9971,0.6636,164,diversite_destinations,90,0.1947,-0.0628,0.0459,0.6295
+235,University Heights/Morris Heights,Bronx,Boro Zone,1,4,TRUE,0.9997,0.8671,1.5455,87,duree_moyenne_min,41.4,-0.5191,-0.995,-0.4143,-0.9786
+236,Upper East Side North,Manhattan,Yellow Zone,5,5,FALSE,1,0.9995,0.7412,150,diversite_destinations,57,-0.4766,-0.0871,0.0389,0.5596
+237,Upper East Side South,Manhattan,Yellow Zone,5,5,FALSE,1,0.9993,0.7641,148,diversite_destinations,84.7,-0.2893,-0.0741,0.0176,0.7031
+238,Upper West Side North,Manhattan,Yellow Zone,5,5,FALSE,0.9995,0.9926,0.5932,180,trajets_par_heure,56.8,-0.4472,-0.1291,0.0733,0.3604
+239,Upper West Side South,Manhattan,Yellow Zone,5,5,FALSE,0.9997,0.9985,0.508,200,diversite_destinations,66.4,-0.2729,-0.1024,0.0416,0.414
+241,Van Cortlandt Village,Bronx,Boro Zone,1,4,TRUE,0.9999,0.9924,2.1216,41,duree_moyenne_min,56.1,-0.3897,-1.589,-0.842,-1.0562
+242,Van Nest/Morris Park,Bronx,Boro Zone,1,4,TRUE,0.963,0.9148,1.9084,60,duree_moyenne_min,60.8,-0.2718,-1.4886,-0.5844,-1.0053
+243,Washington Heights North,Manhattan,Boro Zone,2,2,FALSE,1,0.9916,1.1333,107,duree_moyenne_min,48.9,-0.3537,-0.7929,-0.5791,-0.4419
+244,Washington Heights South,Manhattan,Boro Zone,2,2,FALSE,0.9996,0.9505,0.9156,128,duree_moyenne_min,46.2,-0.3584,-0.6226,-0.3009,-0.4814
+246,West Chelsea/Hudson Yards,Manhattan,Yellow Zone,5,5,FALSE,0.9806,0.9952,0.5217,197,diversite_destinations,89.7,0.101,-0.1312,0.0234,0.4942
+247,West Concourse,Bronx,Boro Zone,1,4,TRUE,0.9968,0.3702,1.5929,85,duree_moyenne_min,51.2,-0.3014,-1.1397,-0.7082,-0.8037
+248,West Farms/Bronx River,Bronx,Boro Zone,1,4,TRUE,0.9917,0.987,2.2727,27,diversite_destinations,46.7,-0.4148,-1.3344,-0.8945,-1.5531
+249,West Village,Manhattan,Yellow Zone,5,5,FALSE,0.9879,0.9982,0.8163,140,diversite_destinations,50.8,0.5674,-0.0119,0.0741,0.582
+250,Westchester Village/Unionport,Bronx,Boro Zone,1,4,TRUE,0.9925,0.991,2.118,42,duree_moyenne_min,45.6,-0.3198,-1.43,-0.9805,-1.1737
+252,Whitestone,Queens,Boro Zone,4,4,FALSE,0.9889,0.9959,1.0399,113,duree_moyenne_min,75.5,-0.0565,-0.9034,0.0844,-0.505
+254,Williamsbridge/Olinville,Bronx,Boro Zone,1,4,TRUE,1,0.9558,2.1769,36,duree_moyenne_min,61.1,-0.5244,-1.7017,-0.694,-1.0424
+255,Williamsburg (North Side),Brooklyn,Boro Zone,1,3,TRUE,0.9811,0.9999,1.0286,116,trajets_par_heure,79.1,0.9151,-0.4265,0.1274,0.1502
+256,Williamsburg (South Side),Brooklyn,Boro Zone,1,3,TRUE,0.9218,0.9994,0.7077,158,trajets_par_heure,49.8,0.4995,-0.4683,0.0367,-0.1754
+257,Windsor Terrace,Brooklyn,Boro Zone,1,4,TRUE,0.5967,0.9661,0.9845,119,duree_moyenne_min,72,-0.196,-0.8354,-0.2927,-0.3839
+258,Woodhaven,Queens,Boro Zone,1,4,TRUE,0.9964,0.9769,1.7083,76,diversite_destinations,49.8,-0.3992,-1.0011,-0.5515,-1.2053
+259,Woodlawn/Wakefield,Bronx,Boro Zone,1,4,TRUE,0.9995,0.9994,2.2606,29,duree_moyenne_min,65.6,-0.4142,-1.8303,-0.5496,-1.1344
+260,Woodside,Queens,Boro Zone,3,3,FALSE,0.9433,0.9766,0.6206,177,duree_moyenne_min,64.3,-0.094,-0.4975,-0.0536,-0.3548
+261,World Trade Center,Manhattan,Yellow Zone,3,3,FALSE,0.9999,1,0.6616,165,diversite_destinations,86.7,-0.0817,-0.2218,0.0474,0.6161
+262,Yorkville East,Manhattan,Yellow Zone,5,5,FALSE,0.9978,0.9802,0.851,136,diversite_destinations,55.5,-0.5666,0.0119,0.0265,0.6342
+263,Yorkville West,Manhattan,Yellow Zone,5,5,FALSE,0.9986,0.9951,0.4914,201,diversite_destinations,82.8,-0.1763,-0.0995,-0.0254,0.4471

@@ -14,19 +14,19 @@ FIG_DIR  <- if (MODE_TEST) "figures_test" else "figures"
 for (d in c(DATA_DIR, OUT_DIR, FIG_DIR)) dir.create(d, showWarnings = FALSE, recursive = TRUE)
 
 # ---- Sources officielles (NYC TLC) -------------------------------------------
-URL_TRAJETS <- "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet"
+URL_TRAJETS <- "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-01.parquet"
 URL_LOOKUP  <- "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv"
 URL_SHAPE   <- "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zones.zip"
 
-F_TRAJETS   <- file.path(DATA_DIR, if (MODE_TEST) "trajets_simules.csv" else "yellow_tripdata_2025-01.parquet")
+F_TRAJETS   <- file.path(DATA_DIR, if (MODE_TEST) "trajets_simules.csv" else "yellow_tripdata_2026-01.parquet")
 F_LOOKUP    <- file.path(DATA_DIR, "taxi_zone_lookup.csv")
 F_SHAPE_ZIP <- file.path(DATA_DIR, "taxi_zones.zip")
 F_SHAPE_DIR <- file.path(DATA_DIR, "taxi_zones")
 
 # ---- Periode etudiee et definition jour / nuit --------------------------------
-DEBUT   <- as.POSIXct("2025-01-01 00:00:00", tz = "UTC")
-FIN     <- as.POSIXct("2025-02-01 00:00:00", tz = "UTC")   # exclu
-N_JOURS <- 31
+DEBUT   <- as.POSIXct("2026-01-01 00:00:00", tz = "UTC")
+FIN     <- as.POSIXct("2026-02-01 00:00:00", tz = "UTC")   # exclu
+N_JOURS <- as.integer(difftime(FIN, DEBUT, units = "days"))
 HEURES_JOUR <- 6:17                       # jour = 06:00-17:59, nuit = 18:00-05:59
 HEURES_PAR_PERIODE <- N_JOURS * 12        # 372 h pour le jour, 372 h pour la nuit
 
@@ -70,13 +70,22 @@ PROP_BOOT <- 0.8
 # ---- Analyse jour / nuit (section 7) --------------------------------------------------
 METHODE_REFERENCE <- "EM"    # "EM" ou "DBSCAN" : modele de reference pour les transitions
 
-# ---- Noms des profils : A REMPLIR APRES LECTURE DES RESULTATS ------------------------
-# Exemple : NOMS_PROFILS_EM <- c("1" = "forte activite / trajets courts", "2" = "trajets longs")
-NOMS_PROFILS_EM     <- NULL
-NOMS_PROFILS_DBSCAN <- NULL
+# ---- Noms des profils EM et DBSCAN -------------------------------------------
 
+NOMS_PROFILS_EM <- c(
+  "1" = "Forte activite - trajets longs",
+  "2" = "Tres faible activite - trajets longs",
+  "3" = "Tres forte activite - trajets courts",
+  "4" = "Activite intermediaire - trajets moderes",
+  "5" = "Faible activite - duree elevee"
+)
+
+NOMS_PROFILS_DBSCAN <- c(
+  "1" = "Profil dominant",
+  "2" = "Faible activite - faible diversite"
+)
 # ---- Fiches "identite de mobilite" (NULL = 3 zones au plus fort MSS + 1 zone stable) ---
 FICHES_ZONES <- NULL
 
-SEED <- 2025
+SEED <- 2026
 source("utils.R")

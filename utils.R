@@ -79,6 +79,8 @@ asymetrie <- function(x) {
 }
 
 entropie_normalisee <- function(n, n_max) {
+  n <- n[!is.na(n) & n > 0]
+  if (length(n) == 0 || !is.finite(n_max) || n_max <= 1) return(0)
   p <- n / sum(n)
   -sum(p * log(p)) / log(n_max)
 }
@@ -94,7 +96,7 @@ nmi <- function(a, b) {
 
 # ---- Indices internes de qualite du clustering ----------------------------------
 silhouette_moyenne <- function(X, labels) {
-  if (length(unique(labels)) < 2) return(NA_real_)
+  if (length(unique(labels)) < 2 || length(unique(labels)) >= nrow(X)) return(NA_real_)
   s <- cluster::silhouette(as.integer(factor(labels)), dist(X))
   mean(s[, "sil_width"])
 }
@@ -108,6 +110,7 @@ indice_davies_bouldin <- function(X, labels) {
     mean(sqrt(rowSums(sweep(Xi, 2, cent[i, ])^2)))
   }, numeric(1))
   D <- as.matrix(dist(cent))
+  if (any(D[upper.tri(D)] <= 0)) return(NA_real_)
   mean(vapply(seq_len(k), function(i) max((S[i] + S[-i]) / D[i, -i]), numeric(1)))
 }
 
@@ -120,6 +123,7 @@ indice_calinski_harabasz <- function(X, labels) {
     B <- B + nrow(Xi) * sum((ci - g)^2)
     W <- W + sum(sweep(Xi, 2, ci)^2)
   }
+  if (!is.finite(W) || W <= 0) return(NA_real_)
   (B / (k - 1)) / (W / (n - k))
 }
 

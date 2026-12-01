@@ -34,7 +34,9 @@ ecrire_csv(grille, "DBSCAN_grille.csv")
 if (!is.null(DBSCAN_EPS) && !is.null(DBSCAN_MINPTS)) {
   eps_f <- DBSCAN_EPS; mp_f <- DBSCAN_MINPTS; regle <- "parametres fixes dans config.R"
 } else {
-  cand <- grille |> filter(n_clusters >= 2, n_clusters <= DBSCAN_MAX_CLUSTERS, pct_bruit <= 100 * DBSCAN_MAX_BRUIT)
+  cand <- grille |> filter(n_clusters >= 2, n_clusters <= DBSCAN_MAX_CLUSTERS,
+                            pct_bruit <= 100 * DBSCAN_MAX_BRUIT,
+                            is.finite(silhouette_hors_bruit))
   if (nrow(cand) > 0) {
     ch <- cand |> arrange(desc(silhouette_hors_bruit), pct_bruit) |> slice(1)
     regle <- sprintf("silhouette maximale parmi %d combinaisons (2 a %d clusters, bruit <= %d %%)",

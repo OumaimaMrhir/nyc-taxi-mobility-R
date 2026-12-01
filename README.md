@@ -16,7 +16,7 @@ Projet du cours **Fouille de données avancée** (Master 2 IDEAL, Université de
 - **Évaluation** : `cluster` (silhouette), indices Davies-Bouldin et Calinski-Harabasz, ARI, NMI, bootstrap
 - **Visualisation** : `ggplot2`, `scales`, `sf` (cartes)
 - **Lecture Parquet** : `arrow`
-- **Source des données** : NYC TLC Trip Record Data (taxis jaunes, janvier 2025)
+- **Source des données** : NYC TLC Trip Record Data (taxis jaunes, janvier 2026)
 
 ## 🏗️ Architecture du projet
 

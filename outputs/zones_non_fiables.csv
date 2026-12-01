@@ -1,0 +1,69 @@
+PULocationID,zone,borough,periode,n_trajets,statut
+1,Newark Airport,EWR,jour,13,peu_de_trajets
+1,Newark Airport,EWR,nuit,7,peu_de_trajets
+2,Jamaica Bay,Queens,jour,2,peu_de_trajets
+2,Jamaica Bay,Queens,nuit,1,peu_de_trajets
+5,Arden Heights,Staten Island,jour,0,absent
+5,Arden Heights,Staten Island,nuit,2,peu_de_trajets
+6,Arrochar/Fort Wadsworth,Staten Island,nuit,22,peu_de_trajets
+8,Astoria Park,Queens,jour,24,peu_de_trajets
+8,Astoria Park,Queens,nuit,11,peu_de_trajets
+23,Bloomfield/Emerson Hill,Staten Island,jour,20,peu_de_trajets
+23,Bloomfield/Emerson Hill,Staten Island,nuit,9,peu_de_trajets
+27,Breezy Point/Fort Tilden/Riis Beach,Queens,jour,4,peu_de_trajets
+27,Breezy Point/Fort Tilden/Riis Beach,Queens,nuit,4,peu_de_trajets
+30,Broad Channel,Queens,jour,9,peu_de_trajets
+30,Broad Channel,Queens,nuit,14,peu_de_trajets
+31,Bronx Park,Bronx,nuit,23,peu_de_trajets
+44,Charleston/Tottenville,Staten Island,jour,1,peu_de_trajets
+44,Charleston/Tottenville,Staten Island,nuit,0,absent
+46,City Island,Bronx,nuit,22,peu_de_trajets
+57,Corona,Queens,jour,23,peu_de_trajets
+58,Country Club,Bronx,nuit,25,peu_de_trajets
+59,Crotona Park,Bronx,jour,26,peu_de_trajets
+59,Crotona Park,Bronx,nuit,7,peu_de_trajets
+84,Eltingville/Annadale/Prince's Bay,Staten Island,jour,2,peu_de_trajets
+84,Eltingville/Annadale/Prince's Bay,Staten Island,nuit,0,absent
+96,Forest Park/Highland Park,Queens,nuit,27,peu_de_trajets
+99,Freshkills Park,Staten Island,jour,0,absent
+99,Freshkills Park,Staten Island,nuit,0,absent
+103,Governor's Island/Ellis Island/Liberty Island,Manhattan,jour,0,absent
+103,Governor's Island/Ellis Island/Liberty Island,Manhattan,nuit,0,absent
+104,Governor's Island/Ellis Island/Liberty Island,Manhattan,jour,0,absent
+104,Governor's Island/Ellis Island/Liberty Island,Manhattan,nuit,0,absent
+105,Governor's Island/Ellis Island/Liberty Island,Manhattan,jour,2,peu_de_trajets
+105,Governor's Island/Ellis Island/Liberty Island,Manhattan,nuit,0,absent
+109,Great Kills,Staten Island,jour,11,peu_de_trajets
+109,Great Kills,Staten Island,nuit,3,peu_de_trajets
+110,Great Kills Park,Staten Island,jour,0,absent
+110,Great Kills Park,Staten Island,nuit,0,absent
+111,Green-Wood Cemetery,Brooklyn,jour,7,peu_de_trajets
+111,Green-Wood Cemetery,Brooklyn,nuit,2,peu_de_trajets
+115,Grymes Hill/Clifton,Staten Island,nuit,7,peu_de_trajets
+118,Heartland Village/Todt Hill,Staten Island,jour,11,peu_de_trajets
+118,Heartland Village/Todt Hill,Staten Island,nuit,11,peu_de_trajets
+120,Highbridge Park,Manhattan,nuit,23,peu_de_trajets
+156,Mariners Harbor,Staten Island,jour,11,peu_de_trajets
+156,Mariners Harbor,Staten Island,nuit,1,peu_de_trajets
+172,New Dorp/Midland Beach,Staten Island,jour,18,peu_de_trajets
+172,New Dorp/Midland Beach,Staten Island,nuit,7,peu_de_trajets
+176,Oakwood,Staten Island,jour,13,peu_de_trajets
+176,Oakwood,Staten Island,nuit,5,peu_de_trajets
+184,Pelham Bay Park,Bronx,jour,14,peu_de_trajets
+184,Pelham Bay Park,Bronx,nuit,6,peu_de_trajets
+187,Port Richmond,Staten Island,jour,8,peu_de_trajets
+187,Port Richmond,Staten Island,nuit,2,peu_de_trajets
+199,Rikers Island,Bronx,jour,1,peu_de_trajets
+199,Rikers Island,Bronx,nuit,2,peu_de_trajets
+204,Rossville/Woodrow,Staten Island,jour,1,peu_de_trajets
+204,Rossville/Woodrow,Staten Island,nuit,0,absent
+206,Saint George/New Brighton,Staten Island,jour,11,peu_de_trajets
+206,Saint George/New Brighton,Staten Island,nuit,6,peu_de_trajets
+214,South Beach/Dongan Hills,Staten Island,nuit,16,peu_de_trajets
+221,Stapleton,Staten Island,nuit,14,peu_de_trajets
+245,West Brighton,Staten Island,jour,9,peu_de_trajets
+245,West Brighton,Staten Island,nuit,3,peu_de_trajets
+251,Westerleigh,Staten Island,jour,14,peu_de_trajets
+251,Westerleigh,Staten Island,nuit,6,peu_de_trajets
+253,Willets Point,Queens,jour,9,peu_de_trajets
+253,Willets Point,Queens,nuit,9,peu_de_trajets

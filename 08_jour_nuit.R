@@ -30,6 +30,7 @@ larges <- cl |> select(PULocationID, periode, cluster, prob_max) |>
   pivot_wider(names_from = periode, values_from = c(cluster, prob_max), names_glue = "{.value}_{periode}")
 n_au_moins_un <- nrow(larges)
 larges <- larges |> filter(!is.na(cluster_jour), !is.na(cluster_nuit))
+if (nrow(larges) == 0) stop("Aucune zone ne possede deux profils fiables. Revoir MIN_TRAJETS et la collecte.")
 n_exclues <- n_au_moins_un - nrow(larges)
 
 # ---- MSS : distance entre vecteurs standardises jour / nuit ------------------------------------------------------------------------
@@ -41,7 +42,8 @@ diffs <- matrix(diffs, nrow = nrow(m), dimnames = list(NULL, vars))
 d2 <- diffs^2
 mss <- tibble(PULocationID = m$PULocationID, MSS = sqrt(rowSums(d2)),
               variable_principale = vars[max.col(d2, ties.method = "first")],
-              contribution_principale_pct = round(100 * apply(d2, 1, max) / rowSums(d2), 1))
+              contribution_principale_pct = ifelse(rowSums(d2) > 0,
+                round(100 * apply(d2, 1, max) / pmax(rowSums(d2), .Machine$double.eps), 1), 0))
 mss <- bind_cols(mss, as_tibble(round(diffs, 4)) |> rename_with(~ paste0("diff_", .x)))
 
 zj <- larges |>
@@ -74,7 +76,8 @@ resume <- c(
   sprintf("Zones qui changent de groupe entre le jour et la nuit : %d (%.1f %%)", sum(zj$change), 100 * mean(zj$change)),
   sprintf("MSS : mediane %.2f | 3e quartile %.2f | maximum %.2f", median(zj$MSS), quantile(zj$MSS, .75), max(zj$MSS)),
   sprintf("MSS median des zones qui changent de groupe : %.2f | qui restent dans le meme groupe : %.2f",
-          median(zj$MSS[zj$change]), if (any(!zj$change)) median(zj$MSS[!zj$change]) else NA_real_),
+          if (any(zj$change)) median(zj$MSS[zj$change]) else NA_real_,
+          if (any(!zj$change)) median(zj$MSS[!zj$change]) else NA_real_),
   sprintf("Zones qui restent dans le meme groupe avec un MSS superieur au 3e quartile : %d", sum(!zj$change & zj$MSS > quantile(zj$MSS, .75))))
 writeLines(resume, file.path(OUT_DIR, "resume_jour_nuit.txt"))
 cat("\n=== Jour / nuit ===\n"); cat(resume, sep = "\n")

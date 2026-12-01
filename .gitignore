@@ -1,6 +1,30 @@
+# Donnees sources
 data/
 data_test/
+
+# Fichiers volumineux
+*.parquet
+*.rds
+*.RData
+
+# Resultats des tests
 outputs_test/
 figures_test/
+
+# Sauvegardes
+*.bak
+sensibilite/reference_30_outputs/
+sensibilite/reference_30_figures/
+
+# Environnement R
 .Rhistory
-.RData
+.Rproj.user/
+.Ruserdata
+
+# Journaux
+*.log
+
+# IDE et systeme
+.vscode/
+.DS_Store
+Thumbs.db

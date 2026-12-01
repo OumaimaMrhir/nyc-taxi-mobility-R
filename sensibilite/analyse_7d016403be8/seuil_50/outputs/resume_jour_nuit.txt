@@ -1,0 +1,6 @@
+Methode de reference : EM
+Zones avec au moins un profil fiable : 228 | avec deux profils fiables (analysees) : 216 | exclues (profil non fiable ou absent une periode) : 12
+Zones qui changent de groupe entre le jour et la nuit : 110 (50.9 %)
+MSS : mediane 1.13 | 3e quartile 1.95 | maximum 3.76
+MSS median des zones qui changent de groupe : 1.85 | qui restent dans le meme groupe : 0.79
+Zones qui restent dans le meme groupe avec un MSS superieur au 3e quartile : 10

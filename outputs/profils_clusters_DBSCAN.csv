@@ -1,0 +1,4 @@
+cluster_DBSCAN,n_profils,pct_profils_jour,trajets_median,trajets_par_heure,duree_moyenne_min,taux_trajets_longs,diversite_destinations
+0,14,64.3,531,43.925,41.093,0.794,0.735
+1,441,50.3,831,19.988,26.332,0.358,0.747
+2,3,66.7,38,0.108,30.239,0.566,0.537
