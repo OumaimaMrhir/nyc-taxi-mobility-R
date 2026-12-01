@@ -14,7 +14,7 @@
 
 **Université de Lorraine — Metz · Fouille de données avancée**
 
-[Présentation](#1-contexte-et-problématique) · [Données](#2-description-et-pertinence-des-données) · [Pipeline](#3-architecture-du-pipeline) · [Résultats](#6-résultats-des-classifications) · [Robustesse](#8-analyse-de-sensibilité) · [Exécution](#9-reproduire-les-résultats)
+[Présentation](#1-contexte-et-problématique) · [Données](#2-description-et-pertinence-des-données) · [Pipeline](#3-architecture-du-pipeline) · [Résultats](#6-résultats-des-classifications) · [Robustesse](#8-analyse-de-sensibilité) · [Exécution](#9-installation-et-reproduction-complète-du-projet)
 
 <img src="figures/09_carte_EM.png" alt="Cartographie des profils EM de jour et de nuit" width="850">
 
@@ -292,66 +292,214 @@ La fiabilité d'un profil dépend du seuil minimal de courses. Le script `10_sen
 
 Les comparaisons de partitions portent sur 444 profils communs et celles des rangs MSS sur 216 zones communes. La typologie EM est plus concordante entre ces configurations que DBSCAN ; le classement MSS est particulièrement robuste aux seuils testés. Cette expérience ne prouve pas une robustesse à toutes les autres décisions méthodologiques.
 
-## 9. Reproduire les résultats
+## 9. Installation et reproduction complète du projet
 
-### Prérequis
+> **Démarrage rapide :** cloner la branche contenant la version finale, installer R et ses packages, puis lancer `Rscript run_all.R`. Les trois sources officielles sont récupérées par `01_collecte.R` si elles sont absentes. Le script `10_sensibilite.R` s'exécute ensuite séparément.
 
-- R ≥ 4.2, avec une connexion internet pour la collecte initiale et suffisamment d'espace disque.
-- Un terminal PowerShell, Bash ou équivalent, ouvert à la racine du dépôt.
+### 9.1 Préparer l'environnement
 
-```bash
+Installer [Git](https://git-scm.com/downloads) et [R](https://cran.r-project.org/) (version 4.2 ou supérieure). VS Code ou RStudio est facultatif. Prévoir une connexion Internet, de l'espace disque pour les fichiers intermédiaires et suffisamment de mémoire pour traiter plusieurs millions de courses. Les commandes ci-dessous s'exécutent depuis un terminal, à la racine du dépôt.
+
+Sous Windows, vérifier :
+
+```powershell
+git --version
+Rscript --version
+```
+
+Si `Rscript` n'est pas reconnu, ajouter le dossier `bin` de l'installation R au PATH ou utiliser son chemin complet (à adapter à la version installée).
+
+### 9.2 Récupérer le code source
+
+```powershell
 git clone https://github.com/OumaimaMrhir/nyc-taxi-mobility-R.git
 cd nyc-taxi-mobility-R
 ```
 
-Si la version finale se trouve encore sur la branche de développement, utiliser `git switch feature/mobility-analysis` après le clonage, une fois cette branche publiée.
+Si la version finale est encore sur la branche de développement (après publication de celle-ci) :
 
-```r
-# Dans R ou RStudio
-install.packages(c("dplyr", "tidyr", "lubridate", "readr", "ggplot2",
-                   "mclust", "dbscan", "cluster", "sf", "scales",
-                   "vctrs", "arrow", "tibble"),
-                 repos = "https://cloud.r-project.org")
+```powershell
+git switch feature/mobility-analysis
 ```
 
-<details>
-<summary>Windows : résoudre un problème de droits d'écriture dans Program Files</summary>
+Après fusion de la Pull Request, la branche `main` pourra être utilisée directement. Vérifier la branche avec `git branch --show-current` et la présence de `config.R`, `utils.R` et `run_all.R` avec `Get-ChildItem` (ou `ls` sous Linux/macOS).
+
+### 9.3 Installer les dépendances R
+
+Sous PowerShell, créer d'abord la bibliothèque utilisateur pour éviter les erreurs de permissions dans `Program Files` :
 
 ```powershell
 Rscript -e "dir.create(Sys.getenv('R_LIBS_USER'), recursive=TRUE, showWarnings=FALSE)"
 ```
 
-Relancer ensuite l'installation dans une nouvelle session R. Pour contrôler le chemin de la bibliothèque : `Rscript -e ".libPaths()"`.
-</details>
-
-### Exécution sous Windows (PowerShell)
+Installer uniquement les packages absents :
 
 ```powershell
-# Test fonctionnel sur données simulées
+Rscript -e "p <- c('dplyr','tidyr','lubridate','readr','ggplot2','mclust','dbscan','cluster','sf','scales','vctrs','arrow','tibble'); m <- setdiff(p, rownames(installed.packages())); if(length(m)) install.packages(m, lib=Sys.getenv('R_LIBS_USER'), repos='https://cloud.r-project.org')"
+```
+
+Vérifier que tous les packages peuvent être chargés :
+
+```powershell
+Rscript -e "p <- c('dplyr','tidyr','lubridate','readr','ggplot2','mclust','dbscan','cluster','sf','scales','vctrs','arrow','tibble'); ok <- vapply(p, requireNamespace, logical(1), quietly=TRUE); print(ok); stopifnot(all(ok))"
+```
+
+Tous les résultats doivent être `TRUE`. Sous Linux/macOS, les mêmes commandes R peuvent être utilisées ; selon le système, `sf` et `arrow` peuvent nécessiter des bibliothèques système supplémentaires. Consulter leurs documentations si l'installation échoue.
+
+### 9.4 Acquisition des données officielles
+
+Les données volumineuses ne sont pas distribuées dans Git. La collecte est automatisée dans `01_collecte.R` et les URL sont centralisées dans `config.R`. En mode réel, le script réutilise les fichiers présents et télécharge les fichiers manquants.
+
+```powershell
+$env:NYC_TEST = "0"
+Rscript 01_collecte.R
+```
+
+Si le téléchargement automatique échoue, récupérer manuellement les mêmes fichiers officiels (sans passer par Kaggle) :
+
+| Fichier à placer dans `data/` | Lien direct | Fonction |
+|---|---|---|
+| `yellow_tripdata_2026-01.parquet` | [Télécharger le Parquet](https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-01.parquet) | Courses réelles de janvier 2026 |
+| `taxi_zone_lookup.csv` | [Télécharger le CSV](https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv) | Référentiel des identifiants de zones |
+| `taxi_zones.zip` | [Télécharger le ZIP](https://d37ci6vzurychx.cloudfront.net/misc/taxi_zones.zip) | Géométries pour les cartes |
+
+Alternative manuelle entièrement en PowerShell :
+
+```powershell
+New-Item -ItemType Directory -Path data -Force
+Invoke-WebRequest -Uri 'https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-01.parquet' -OutFile 'data/yellow_tripdata_2026-01.parquet'
+Invoke-WebRequest -Uri 'https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv' -OutFile 'data/taxi_zone_lookup.csv'
+Invoke-WebRequest -Uri 'https://d37ci6vzurychx.cloudfront.net/misc/taxi_zones.zip' -OutFile 'data/taxi_zones.zip'
+Rscript 01_collecte.R
+```
+
+Le script de collecte extrait également le shapefile dans `data/taxi_zones/`. Ne pas modifier les fichiers bruts. Vérifier la structure obtenue :
+
+```text
+data/
+├── yellow_tripdata_2026-01.parquet
+├── taxi_zone_lookup.csv
+├── taxi_zones.zip
+└── taxi_zones/                 # Shapefile et fichiers associés
+```
+
+L'audit initial génère `outputs/exploration_schema.csv` et `outputs/exploration_resume.csv`. Pour le fichier utilisé dans cette étude, il doit retrouver 3 724 889 courses. Une éventuelle révision de la source officielle peut modifier ce chiffre.
+
+### 9.5 Tester le pipeline sans données réelles (facultatif)
+
+```powershell
 $env:NYC_TEST = "1"
 Rscript tests/simuler_donnees.R
 Rscript run_all.R
+```
 
-# Analyse réelle (janvier 2026)
+Les données fictives et leurs résultats sont isolés dans `data_test/`, `outputs_test/` et `figures_test/`. Le message `Pipeline termine.` confirme que les neuf étapes ont été parcourues. Les chiffres du mode test ne constituent pas des résultats scientifiques. Les noms de clusters définis pour les données réelles ne doivent pas être interprétés en mode test.
+
+### 9.6 Exécuter l'analyse réelle de bout en bout
+
+Dans le même terminal, désactiver impérativement le mode test :
+
+```powershell
 $env:NYC_TEST = "0"
 Rscript run_all.R
+```
 
-# Analyse de sensibilité, après l'exécution réelle au seuil 30
+Cette commande lance les étapes 01 à 09 dans l'ordre, y compris la collecte. Il est donc inutile d'exécuter manuellement chaque script si l'on souhaite simplement reproduire le projet complet.
+
+Pour conserver un journal d'exécution sous Windows :
+
+```powershell
+Rscript run_all.R 2>&1 | Tee-Object -FilePath execution_reelle.log
+$LASTEXITCODE
+```
+
+Un code de sortie `0` et le message `Pipeline termine.` indiquent une exécution réussie. Selon la version de PowerShell, les messages R envoyés sur stderr peuvent apparaître sous la forme `NativeCommandError` ; vérifier le code de sortie et les messages effectifs avant de conclure à un échec.
+
+### 9.7 Comprendre les entrées et sorties de chaque étape
+
+| Étape | Entrée principale | Traitement | Sortie principale |
+|---|---|---|---|
+| `01_collecte.R` | Sources TLC | Téléchargement, audit et schéma | `exploration_resume.csv`, `exploration_schema.csv` |
+| `02_nettoyage.R` | Courses brutes | Contrôles qualité, conversions | `taxi_cleaned.parquet` (ou RDS), `journal_qualite.csv` |
+| `03_features.R` | Courses nettoyées + référentiel | Agrégation zone × période | `zone_profiles.csv`, `zones_non_fiables.csv` |
+| `04_exploration.R` | Profils fiables | Corrélations, transformations, standardisation, ACP | `zone_profiles_scaled.csv`, `variables_retenues.csv`, `pca_coords.csv` |
+| `05_EM.R` | Profils standardisés | Mélange gaussien, BIC, initialisations | `clusters_EM.csv`, `profils_clusters_EM.csv`, `modele_EM.rds` |
+| `06_DBSCAN.R` | Profils standardisés | Grille eps/minPts et bruit | `clusters_DBSCAN.csv`, `DBSCAN_grille.csv`, `modele_DBSCAN.rds` |
+| `07_comparaison.R` | Partitions EM et DBSCAN | Indices internes, accord et stabilité | `comparaison_EM_DBSCAN.csv`, `stabilite_bootstrap.csv` |
+| `08_jour_nuit.R` | Modèle de référence + profils | Transitions et MSS | `zones_jour_nuit.csv`, `matrice_transitions.csv`, `mss_classement.csv` |
+| `09_visualisations.R` | Résultats précédents + shapefile | Cartes, ACP, fiches individuelles | Graphiques PNG dans `figures/` |
+| `10_sensibilite.R` | Profils et résultats réels au seuil 30 | Scénarios isolés 20 et 50, comparaison avec 30 | `sensibilite/analyse_*/comparaison_sensibilite.csv` |
+
+Les fichiers tabulaires des étapes 01 à 09 sont enregistrés dans `outputs/`. Les scripts peuvent être exécutés séparément si leurs entrées existent. Par exemple, pour régénérer uniquement les figures après un changement de présentation :
+
+```powershell
+$env:NYC_TEST = "0"
+Rscript 09_visualisations.R
+```
+
+Après un changement d'un paramètre statistique, reprendre à partir de la première étape affectée et relancer les étapes qui en dépendent. Les noms de clusters dans `config.R` doivent être revus si les partitions changent.
+
+### 9.8 Exécuter le test de sensibilité
+
+Après l'exécution réelle complète au seuil de référence `MIN_TRAJETS <- 30` et avec EM comme méthode de référence :
+
+```powershell
 Rscript 10_sensibilite.R
 ```
 
-### Exécution sous Linux / macOS
+Le script reprend la table `zone_profiles.csv`, réutilise les résultats de référence et réexécute les étapes 04 à 08 pour les seuils 20 et 50, dans des dossiers séparés. Il ne recommence pas le téléchargement ni le nettoyage des courses. Il ne modifie pas le `config.R` principal.
+
+```powershell
+Get-ChildItem sensibilite -Recurse -Filter comparaison_sensibilite.csv
+```
+
+Le tableau compare notamment les effectifs, la stabilité ARI, les changements jour/nuit et la corrélation des classements MSS sur une population commune.
+
+### 9.9 Équivalent Linux / macOS (Bash)
+
+Après clonage et installation des dépendances :
 
 ```bash
+# Test facultatif
 NYC_TEST=1 Rscript tests/simuler_donnees.R
 NYC_TEST=1 Rscript run_all.R
+
+# Analyse réelle et sensibilité
 NYC_TEST=0 Rscript run_all.R
 NYC_TEST=0 Rscript 10_sensibilite.R
 ```
 
-Les résultats simulés servent uniquement à valider le fonctionnement informatique. Ils ne doivent pas être utilisés comme résultats scientifiques. Les données réelles et les fichiers intermédiaires volumineux sont téléchargés ou reconstruits localement.
+### 9.10 Vérifier les résultats et résoudre les erreurs courantes
 
-### Configuration de référence
+| Contrôle de référence | Résultat observé dans l'étude |
+|---|---:|
+| Courses brutes | 3 724 889 |
+| Courses nettoyées | 3 508 506 |
+| Profils fiables | 458 |
+| Zones comparables jour/nuit | 224 |
+| Clusters EM | 5 |
+| Clusters DBSCAN | 2 |
+| Zones changeant de cluster EM | 98 |
+
+Ces chiffres sont des repères pour la configuration étudiée, non une garantie de reproduction bit à bit avec d'autres versions de R, des packages ou des données.
+
+| Problème | Action |
+|---|---|
+| `Rscript` non reconnu | Vérifier le PATH ou utiliser le chemin complet de l'exécutable |
+| Bibliothèque R non accessible en écriture | Créer la bibliothèque utilisateur (section 9.3), puis relancer l'installation |
+| Package manquant | Reprendre l'installation et vérifier `requireNamespace()` |
+| Téléchargement interrompu | Vérifier la connexion, retirer uniquement le fichier incomplet, puis relancer la collecte ou télécharger manuellement |
+| Fichier CSV intermédiaire introuvable | Exécuter les étapes précédentes dans l'ordre, depuis la racine du projet |
+| Résultats dans `outputs_test/` | Désactiver `NYC_TEST` et relancer l'analyse réelle |
+| Cartes absentes | Vérifier le ZIP et les fichiers du shapefile, puis relancer 01 et 09 |
+
+Pour documenter l'environnement de reproduction :
+
+```powershell
+Rscript -e "sessionInfo()"
+```
+
+### 9.11 Configuration de référence
 
 | Paramètre | Valeur |
 |---|---|
