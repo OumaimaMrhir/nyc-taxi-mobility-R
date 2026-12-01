@@ -45,7 +45,7 @@ ecrire_csv(schema, "exploration_schema.csv")
 q <- function(x, p) unname(quantile(x, p, na.rm = TRUE))
 resume <- tibble(
   indicateur = c("Nombre de trajets", "Premier depart", "Dernier depart",
-                 "Departs hors janvier 2025", "Arrivee avant ou egale au depart",
+                 "Departs hors janvier 2026", "Arrivee avant ou egale au depart",
                  "Distance <= 0", "Distance mediane (miles)", "Distance p99 (miles)", "Distance max (miles)",
                  "Duree mediane (min)", "Duree p99 (min)", "Duree max (min)",
                  "Zones de depart distinctes", "Departs en zones 264/265",

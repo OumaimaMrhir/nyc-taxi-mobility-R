@@ -26,7 +26,7 @@ P <- list(
   nocturne     = list(jour = c(300, log(2.2), 13, .9),  nuit = c(1400, log(2.8), 19, .8)))
 
 perm <- lapply(zones, function(z) sample(zones))
-base <- as.POSIXct("2025-01-01 00:00:00", tz = "UTC")
+base <- as.POSIXct("2026-01-01 00:00:00", tz = "UTC")
 lst <- list()
 for (z in zones) for (per in c("jour", "nuit")) {
   a <- if (per == "jour") arch[z] else arch_nuit[z]
@@ -53,7 +53,7 @@ i <- pick(.002); d$trip_distance[i] <- runif(length(i), 150, 300)
 i <- pick(.003); d$tpep_dropoff_datetime[i] <- d$tpep_pickup_datetime[i] + 5 * 3600
 i <- pick(.002); d$tpep_dropoff_datetime[i] <- d$tpep_pickup_datetime[i] + 20
 i <- pick(.003); d$trip_distance[i] <- 40; d$tpep_dropoff_datetime[i] <- d$tpep_pickup_datetime[i] + 600
-i <- pick(.004); d$tpep_pickup_datetime[i] <- as.POSIXct(sample(c("2024-12-31 23:00:00", "2025-02-02 10:00:00", "2007-12-05 18:45:00"), length(i), TRUE), tz = "UTC")
+i <- pick(.004); d$tpep_pickup_datetime[i] <- as.POSIXct(sample(c("2025-12-31 23:00:00", "2026-02-02 10:00:00", "2007-12-05 18:45:00"), length(i), TRUE), tz = "UTC")
 i <- pick(.003); d$PULocationID[i] <- sample(c(264, 265), length(i), TRUE)
 i <- pick(.0005); d$trip_distance[i] <- NA
 d <- bind_rows(d, d[pick(.002), ])            # doublons exacts

@@ -1,0 +1,217 @@
+rang_MSS,PULocationID,zone,borough,cluster_jour,cluster_nuit,MSS,variable_principale,contribution_principale_pct
+1,201,Rockaway Park,Queens,1,4,3.7608,diversite_destinations,49.9
+2,22,Bensonhurst West,Brooklyn,1,4,3.2605,diversite_destinations,45.7
+3,149,Madison,Brooklyn,1,4,3.1807,diversite_destinations,52.4
+4,3,Allerton/Pelham Gardens,Bronx,1,4,3.1481,duree_moyenne_min,52.6
+5,178,Ocean Parkway South,Brooklyn,4,4,3.073,diversite_destinations,59.4
+6,29,Brighton Beach,Brooklyn,1,4,2.9925,diversite_destinations,51.9
+7,210,Sheepshead Bay,Brooklyn,1,4,2.9716,duree_moyenne_min,51.2
+8,21,Bensonhurst East,Brooklyn,1,4,2.8966,diversite_destinations,54.3
+9,20,Belmont,Bronx,1,4,2.8215,duree_moyenne_min,73.3
+10,203,Rosedale,Queens,1,4,2.7268,duree_moyenne_min,70.7
+11,92,Flushing,Queens,1,3,2.6484,duree_moyenne_min,68.1
+12,94,Fordham South,Bronx,1,4,2.6162,duree_moyenne_min,58.9
+13,147,Longwood,Bronx,1,4,2.6141,duree_moyenne_min,43.5
+14,18,Bedford Park,Bronx,1,4,2.5843,duree_moyenne_min,50
+15,123,Homecrest,Brooklyn,1,4,2.515,diversite_destinations,52.9
+16,136,Kingsbridge Heights,Bronx,1,4,2.5046,duree_moyenne_min,48.7
+17,155,Marine Park/Mill Basin,Brooklyn,1,4,2.4753,duree_moyenne_min,51.6
+18,222,Starrett City,Brooklyn,1,4,2.4642,diversite_destinations,50.2
+19,38,Cambria Heights,Queens,1,4,2.4633,diversite_destinations,72.1
+20,11,Bath Beach,Brooklyn,4,4,2.4299,duree_moyenne_min,67.1
+21,108,Gravesend,Brooklyn,1,4,2.3751,diversite_destinations,54.1
+22,185,Pelham Parkway,Bronx,1,4,2.3625,duree_moyenne_min,52.4
+23,126,Hunts Point,Bronx,1,4,2.3546,duree_moyenne_min,48.5
+24,139,Laurelton,Queens,1,4,2.3393,duree_moyenne_min,62.7
+25,16,Bayside,Queens,4,4,2.3322,duree_moyenne_min,73.8
+26,197,Richmond Hill,Queens,1,2,2.2991,diversite_destinations,47.6
+27,248,West Farms/Bronx River,Bronx,1,4,2.2727,diversite_destinations,46.7
+28,174,Norwood,Bronx,1,4,2.2677,duree_moyenne_min,47.9
+29,259,Woodlawn/Wakefield,Bronx,1,4,2.2606,duree_moyenne_min,65.6
+30,192,Queensboro Hill,Queens,4,4,2.2527,diversite_destinations,67.2
+31,51,Co-Op City,Bronx,1,4,2.2402,duree_moyenne_min,74.9
+32,183,Pelham Bay,Bronx,4,4,2.2059,duree_moyenne_min,51.7
+33,196,Rego Park,Queens,1,4,2.2028,diversite_destinations,34.5
+34,213,Soundview/Castle Hill,Bronx,1,4,2.1985,duree_moyenne_min,53.3
+35,122,Hollis,Queens,1,4,2.1876,diversite_destinations,63
+36,254,Williamsbridge/Olinville,Bronx,1,4,2.1769,duree_moyenne_min,61.1
+37,56,Corona,Queens,1,4,2.1492,diversite_destinations,39.7
+38,153,Marble Hill,Manhattan,4,4,2.1416,duree_moyenne_min,54
+39,150,Manhattan Beach,Brooklyn,4,4,2.137,duree_moyenne_min,69.4
+40,64,Douglaston,Queens,4,4,2.1262,duree_moyenne_min,84.6
+41,241,Van Cortlandt Village,Bronx,1,4,2.1216,duree_moyenne_min,56.1
+42,250,Westchester Village/Unionport,Bronx,1,4,2.118,duree_moyenne_min,45.6
+43,205,Saint Albans,Queens,1,4,2.1112,duree_moyenne_min,57.6
+44,32,Bronxdale,Bronx,1,4,2.0854,diversite_destinations,44.5
+45,26,Borough Park,Brooklyn,1,2,2.0851,diversite_destinations,56.5
+46,218,Springfield Gardens North,Queens,1,4,2.0637,diversite_destinations,55.1
+47,102,Glendale,Queens,4,4,2.0376,diversite_destinations,59.4
+48,86,Far Rockaway,Queens,1,4,2.0372,diversite_destinations,49.4
+49,200,Riverdale/North Riverdale/Fieldston,Bronx,4,4,2.0355,duree_moyenne_min,62.2
+50,55,Coney Island,Brooklyn,1,4,2.0306,duree_moyenne_min,47.7
+51,98,Fresh Meadows,Queens,1,4,2.0285,duree_moyenne_min,65.3
+52,208,Schuylerville/Edgewater Park,Bronx,1,4,2.0201,duree_moyenne_min,69.9
+53,78,East Tremont,Bronx,1,4,2.0044,duree_moyenne_min,60.5
+54,134,Kew Gardens,Queens,1,4,1.9458,diversite_destinations,55.5
+55,220,Spuyten Duyvil/Kingsbridge,Bronx,1,4,1.9455,duree_moyenne_min,53.3
+56,160,Middle Village,Queens,1,4,1.9453,diversite_destinations,45.3
+57,76,East New York,Brooklyn,2,2,1.9317,duree_moyenne_min,43.7
+58,171,Murray Hill-Queens,Queens,4,4,1.9204,duree_moyenne_min,55.6
+59,117,Hammels/Arverne,Queens,1,4,1.9104,diversite_destinations,72.2
+60,242,Van Nest/Morris Park,Bronx,1,4,1.9084,duree_moyenne_min,60.8
+61,63,Cypress Hills,Brooklyn,1,4,1.9038,diversite_destinations,57.6
+62,47,Claremont/Bathgate,Bronx,1,4,1.8981,duree_moyenne_min,73.8
+63,169,Mount Hope,Bronx,1,4,1.8936,duree_moyenne_min,44.8
+64,182,Parkchester,Bronx,1,4,1.8682,diversite_destinations,58.6
+65,212,Soundview/Bruckner,Bronx,1,4,1.8657,diversite_destinations,49.9
+66,60,Crotona Park East,Bronx,1,4,1.8614,diversite_destinations,46.8
+67,135,Kew Gardens Hills,Queens,1,4,1.8566,diversite_destinations,48.3
+68,165,Midwood,Brooklyn,1,4,1.8527,duree_moyenne_min,56.6
+69,19,Bellerose,Queens,4,4,1.8434,duree_moyenne_min,52.6
+70,121,Hillcrest/Pomonok,Queens,1,4,1.8335,duree_moyenne_min,50.6
+71,119,Highbridge,Bronx,1,4,1.7864,duree_moyenne_min,47.1
+72,81,Eastchester,Bronx,1,4,1.7861,duree_moyenne_min,63.8
+73,128,Inwood Hill Park,Manhattan,4,4,1.7607,duree_moyenne_min,90
+74,130,Jamaica,Queens,1,3,1.7379,duree_moyenne_min,73.9
+75,95,Forest Hills,Queens,1,3,1.7335,duree_moyenne_min,50.3
+76,258,Woodhaven,Queens,1,4,1.7083,diversite_destinations,49.8
+77,131,Jamaica Estates,Queens,1,4,1.7032,diversite_destinations,54.3
+78,180,Ozone Park,Queens,4,4,1.6979,diversite_destinations,50
+79,71,East Flatbush/Farragut,Brooklyn,1,4,1.6816,diversite_destinations,49.3
+80,167,Morrisania/Melrose,Bronx,1,4,1.6721,duree_moyenne_min,66.9
+81,173,North Corona,Queens,4,4,1.6567,duree_moyenne_min,39.8
+82,191,Queens Village,Queens,1,4,1.6367,duree_moyenne_min,49.5
+83,219,Springfield Gardens South,Queens,1,4,1.6102,duree_moyenne_min,90.8
+84,28,Briarwood/Jamaica Hills,Queens,1,4,1.6023,duree_moyenne_min,55.8
+85,247,West Concourse,Bronx,1,4,1.5929,duree_moyenne_min,51.2
+86,217,South Williamsburg,Brooklyn,4,4,1.5825,diversite_destinations,65.5
+87,235,University Heights/Morris Heights,Bronx,1,4,1.5455,duree_moyenne_min,41.4
+88,77,East New York/Pennsylvania Avenue,Brooklyn,1,4,1.5229,duree_moyenne_min,49
+89,39,Canarsie,Brooklyn,2,2,1.5116,duree_moyenne_min,50
+90,159,Melrose South,Bronx,1,4,1.5083,duree_moyenne_min,65.4
+91,227,Sunset Park East,Brooklyn,1,4,1.4959,duree_moyenne_min,68
+92,190,Prospect Park,Brooklyn,4,4,1.492,duree_moyenne_min,58
+93,67,Dyker Heights,Brooklyn,4,4,1.4456,duree_moyenne_min,82.3
+94,82,Elmhurst,Queens,1,3,1.4373,duree_moyenne_min,41.8
+95,91,Flatlands,Brooklyn,1,1,1.3896,duree_moyenne_min,61.6
+96,10,Baisley Park,Queens,1,4,1.3472,duree_moyenne_min,90.2
+97,35,Brownsville,Brooklyn,1,1,1.3221,duree_moyenne_min,45
+98,14,Bay Ridge,Brooklyn,1,4,1.3157,duree_moyenne_min,84.7
+99,69,East Concourse/Concourse Village,Bronx,1,4,1.2718,duree_moyenne_min,62.6
+100,188,Prospect-Lefferts Gardens,Brooklyn,1,1,1.204,duree_moyenne_min,67.9
+101,85,Erasmus,Brooklyn,1,1,1.2023,duree_moyenne_min,64
+102,89,Flatbush/Ditmas Park,Brooklyn,1,1,1.1968,duree_moyenne_min,78.3
+103,127,Inwood,Manhattan,2,2,1.1881,duree_moyenne_min,54.9
+104,72,East Flatbush/Remsen Village,Brooklyn,1,1,1.1539,duree_moyenne_min,44.1
+105,124,Howard Beach,Queens,4,4,1.1451,duree_moyenne_min,97.7
+106,138,LaGuardia Airport,Queens,2,2,1.141,duree_moyenne_min,60.4
+107,243,Washington Heights North,Manhattan,2,2,1.1333,duree_moyenne_min,48.9
+108,62,Crown Heights South,Brooklyn,1,1,1.1284,duree_moyenne_min,72.6
+109,177,Ocean Hill,Brooklyn,1,1,1.1281,duree_moyenne_min,63.6
+110,101,Glen Oaks,Queens,4,4,1.1085,duree_moyenne_min,97.7
+111,168,Mott Haven/Port Morris,Bronx,1,3,1.0906,duree_moyenne_min,82.8
+112,215,South Jamaica,Queens,1,4,1.0868,duree_moyenne_min,72.7
+113,252,Whitestone,Queens,4,4,1.0399,duree_moyenne_min,75.5
+114,228,Sunset Park West,Brooklyn,1,1,1.0395,duree_moyenne_min,76.6
+115,225,Stuyvesant Heights,Brooklyn,1,1,1.03,duree_moyenne_min,69.8
+116,255,Williamsburg (North Side),Brooklyn,1,3,1.0286,trajets_par_heure,79.1
+117,195,Red Hook,Brooklyn,1,4,1.0181,taux_trajets_longs,43.5
+118,132,JFK Airport,Queens,2,2,1.0007,duree_moyenne_min,95.7
+119,257,Windsor Terrace,Brooklyn,1,4,0.9845,duree_moyenne_min,72
+120,70,East Elmhurst,Queens,2,2,0.9838,duree_moyenne_min,79.6
+121,25,Boerum Hill,Brooklyn,1,3,0.9778,duree_moyenne_min,88.1
+122,133,Kensington,Brooklyn,1,4,0.9636,duree_moyenne_min,46.2
+123,12,Battery Park,Manhattan,2,4,0.9571,diversite_destinations,69.3
+124,216,South Ozone Park,Queens,2,2,0.9468,duree_moyenne_min,73.9
+125,34,Brooklyn Navy Yard,Brooklyn,4,3,0.9465,diversite_destinations,81.3
+126,114,Greenwich Village South,Manhattan,5,5,0.9448,trajets_par_heure,73.7
+127,202,Roosevelt Island,Manhattan,1,4,0.9381,duree_moyenne_min,95.6
+128,244,Washington Heights South,Manhattan,2,2,0.9156,duree_moyenne_min,46.2
+129,49,Clinton Hill,Brooklyn,1,1,0.9114,duree_moyenne_min,56.4
+130,53,College Point,Queens,4,4,0.8886,duree_moyenne_min,64.2
+131,80,East Williamsburg,Brooklyn,1,3,0.8667,duree_moyenne_min,53.7
+132,42,Central Harlem North,Manhattan,3,3,0.8651,duree_moyenne_min,59.7
+133,100,Garment District,Manhattan,5,5,0.8587,diversite_destinations,99
+134,230,Times Sq/Theatre District,Manhattan,3,5,0.856,diversite_destinations,66.6
+135,17,Bedford,Brooklyn,1,1,0.8538,duree_moyenne_min,82.5
+136,262,Yorkville East,Manhattan,5,5,0.851,diversite_destinations,55.5
+137,106,Gowanus,Brooklyn,1,3,0.8489,duree_moyenne_min,84
+138,61,Crown Heights North,Brooklyn,1,1,0.8178,duree_moyenne_min,80.5
+139,152,Manhattanville,Manhattan,3,3,0.8167,diversite_destinations,37.7
+140,249,West Village,Manhattan,5,5,0.8163,diversite_destinations,50.8
+141,186,Penn Station/Madison Sq West,Manhattan,5,5,0.804,diversite_destinations,95.2
+142,193,Queensbridge/Ravenswood,Queens,1,3,0.7995,duree_moyenne_min,43
+143,148,Lower East Side,Manhattan,3,5,0.7981,trajets_par_heure,91.4
+144,229,Sutton Place/Turtle Bay North,Manhattan,5,5,0.7877,diversite_destinations,92.3
+145,129,Jackson Heights,Queens,3,3,0.7876,duree_moyenne_min,82.7
+146,116,Hamilton Heights,Manhattan,3,3,0.7871,duree_moyenne_min,46
+147,66,DUMBO/Vinegar Hill,Brooklyn,3,3,0.7708,diversite_destinations,87.1
+148,237,Upper East Side South,Manhattan,5,5,0.7641,diversite_destinations,84.7
+149,181,Park Slope,Brooklyn,1,3,0.7598,duree_moyenne_min,93.9
+150,236,Upper East Side North,Manhattan,5,5,0.7412,diversite_destinations,57
+151,164,Midtown South,Manhattan,5,5,0.7402,diversite_destinations,91.5
+152,189,Prospect Heights,Brooklyn,1,1,0.7355,duree_moyenne_min,89.6
+153,37,Bushwick South,Brooklyn,1,3,0.7249,duree_moyenne_min,91.9
+154,54,Columbia Street,Brooklyn,4,3,0.721,diversite_destinations,74.4
+155,209,Seaport,Manhattan,3,3,0.7154,duree_moyenne_min,60.7
+156,97,Fort Greene,Brooklyn,1,3,0.7134,duree_moyenne_min,92.9
+157,36,Bushwick North,Brooklyn,1,3,0.7096,duree_moyenne_min,58.4
+158,256,Williamsburg (South Side),Brooklyn,1,3,0.7077,trajets_par_heure,49.8
+159,158,Meatpacking/West Village West,Manhattan,5,5,0.7023,diversite_destinations,65.9
+160,179,Old Astoria,Queens,1,3,0.6923,duree_moyenne_min,63.7
+161,198,Ridgewood,Queens,1,3,0.6911,duree_moyenne_min,70.3
+162,226,Sunnyside,Queens,3,3,0.6773,diversite_destinations,63.5
+163,141,Lenox Hill West,Manhattan,5,5,0.6654,diversite_destinations,85.7
+164,234,Union Sq,Manhattan,5,5,0.6636,diversite_destinations,90
+165,261,World Trade Center,Manhattan,3,3,0.6616,diversite_destinations,86.7
+166,223,Steinway,Queens,3,2,0.6609,duree_moyenne_min,81.7
+167,143,Lincoln Square West,Manhattan,5,5,0.6588,trajets_par_heure,49.4
+168,79,East Village,Manhattan,5,5,0.6537,trajets_par_heure,82.1
+169,125,Hudson Sq,Manhattan,5,5,0.6502,diversite_destinations,93.1
+170,40,Carroll Gardens,Brooklyn,1,3,0.6429,diversite_destinations,69.8
+171,113,Greenwich Village North,Manhattan,5,5,0.6375,diversite_destinations,92.8
+172,157,Maspeth,Queens,1,4,0.6375,diversite_destinations,55.9
+173,140,Lenox Hill East,Manhattan,5,5,0.6336,diversite_destinations,47.1
+174,74,East Harlem North,Manhattan,3,3,0.6323,duree_moyenne_min,58.2
+175,142,Lincoln Square East,Manhattan,5,5,0.6316,diversite_destinations,98.7
+176,33,Brooklyn Heights,Brooklyn,1,3,0.628,duree_moyenne_min,84.7
+177,260,Woodside,Queens,3,3,0.6206,duree_moyenne_min,64.3
+178,24,Bloomingdale,Manhattan,5,3,0.6024,diversite_destinations,44.9
+179,52,Cobble Hill,Brooklyn,1,3,0.5939,duree_moyenne_min,54
+180,238,Upper West Side North,Manhattan,5,5,0.5932,trajets_par_heure,56.8
+181,93,Flushing Meadows-Corona Park,Queens,4,4,0.5876,duree_moyenne_min,76.9
+182,145,Long Island City/Hunters Point,Queens,3,3,0.5822,duree_moyenne_min,56.6
+183,7,Astoria,Queens,3,3,0.5821,duree_moyenne_min,58.6
+184,161,Midtown Center,Manhattan,5,5,0.5795,diversite_destinations,87.6
+185,90,Flatiron,Manhattan,5,5,0.5778,diversite_destinations,93.6
+186,211,SoHo,Manhattan,5,5,0.5705,diversite_destinations,68.7
+187,83,Elmhurst/Maspeth,Queens,3,4,0.5686,duree_moyenne_min,49.6
+188,112,Greenpoint,Brooklyn,1,3,0.568,duree_moyenne_min,44.7
+189,144,Little Italy/NoLiTa,Manhattan,5,5,0.5658,trajets_par_heure,58.6
+190,75,East Harlem South,Manhattan,3,3,0.5581,trajets_par_heure,65.6
+191,163,Midtown North,Manhattan,5,5,0.5544,diversite_destinations,89.8
+192,48,Clinton East,Manhattan,5,5,0.5518,diversite_destinations,83.1
+193,151,Manhattan Valley,Manhattan,5,5,0.5489,trajets_par_heure,68.6
+194,43,Central Park,Manhattan,5,5,0.5406,trajets_par_heure,63.7
+195,45,Chinatown,Manhattan,3,3,0.5395,duree_moyenne_min,88.9
+196,41,Central Harlem,Manhattan,3,3,0.534,duree_moyenne_min,51.8
+197,246,West Chelsea/Hudson Yards,Manhattan,5,5,0.5217,diversite_destinations,89.7
+198,65,Downtown Brooklyn/MetroTech,Brooklyn,1,1,0.5182,duree_moyenne_min,75.3
+199,13,Battery Park City,Manhattan,3,3,0.5151,diversite_destinations,70
+200,239,Upper West Side South,Manhattan,5,5,0.508,diversite_destinations,66.4
+201,263,Yorkville West,Manhattan,5,5,0.4914,diversite_destinations,82.8
+202,88,Financial District South,Manhattan,3,3,0.4852,duree_moyenne_min,85.4
+203,50,Clinton West,Manhattan,5,5,0.4825,diversite_destinations,74.5
+204,68,East Chelsea,Manhattan,5,5,0.4721,diversite_destinations,87
+205,162,Midtown East,Manhattan,5,5,0.4457,diversite_destinations,89.3
+206,4,Alphabet City,Manhattan,3,5,0.4231,trajets_par_heure,49.6
+207,87,Financial District North,Manhattan,3,3,0.4058,duree_moyenne_min,58
+208,231,TriBeCa/Civic Center,Manhattan,3,3,0.3852,duree_moyenne_min,50.4
+209,170,Murray Hill,Manhattan,5,5,0.3819,diversite_destinations,67.5
+210,146,Long Island City/Queens Plaza,Queens,3,1,0.3539,duree_moyenne_min,72.3
+211,233,UN/Turtle Bay South,Manhattan,5,5,0.3391,trajets_par_heure,35.8
+212,232,Two Bridges/Seward Park,Manhattan,3,3,0.3336,duree_moyenne_min,93.4
+213,137,Kips Bay,Manhattan,5,5,0.3287,duree_moyenne_min,67.4
+214,107,Gramercy,Manhattan,5,5,0.3222,diversite_destinations,72.5
+215,166,Morningside Heights,Manhattan,3,3,0.3009,trajets_par_heure,44.1
+216,224,Stuy Town/Peter Cooper Village,Manhattan,5,5,0.2774,diversite_destinations,47.3

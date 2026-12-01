@@ -30,8 +30,11 @@ p <- ggplot(d, aes(PC1, PC2, colour = etiq, shape = periode)) +
   scale_shape_manual(values = formes_periode, name = NULL) +
   labs(title = sprintf("Profils de mobilité : clusters EM (G = %d)", length(pal_em)),
        subtitle = "Projection ACP des profils zone × période ; rond = jour, triangle = nuit", x = ax[1], y = ax[2]) +
-  theme_projet()
-sauver_fig(p, "09_acp_EM", 8, 6)
+  theme_projet() +
+  guides(colour = guide_legend(ncol = 2, byrow = TRUE, order = 1),
+         shape = guide_legend(nrow = 1, order = 2)) +
+  theme(legend.box = "vertical", legend.text = element_text(size = 9))
+sauver_fig(p, "09_acp_EM", 10, 7.5)
 
 # ---- 2. ACP DBSCAN avec le bruit --------------------------------------------------------------------------------------------------------------------
 d <- pca |> left_join(db |> select(id_profil, periode, cluster_DBSCAN, bruit), by = "id_profil") |>
@@ -96,14 +99,18 @@ tr <- tr |> mutate(j = factor(j, levels = rev(ordre_j)), n = factor(n, levels = 
 p <- ggplot(tr, aes(n, j, fill = pct_ligne)) +
   geom_tile(colour = "white", linewidth = 1) +
   geom_tile(data = filter(tr, meme), fill = NA, colour = "#191919", linewidth = .9) +
-  geom_text(aes(label = n_zones), size = 3.8, colour = "#191919") +
+  geom_text(aes(label = n_zones, colour = ifelse(pct_ligne >= 55, "clair", "fonce")), size = 3.8) +
+  scale_colour_manual(values = c(fonce = "#191919", clair = "#ffffff"), guide = "none") +
   scale_fill_gradient(low = SEQ_BAS, high = SEQ_HAUT, name = "% de la ligne", limits = c(0, 100)) +
-  scale_x_discrete(position = "top") +
+  scale_x_discrete(position = "top", labels = scales::label_wrap(17)) +
+  scale_y_discrete(labels = scales::label_wrap(27)) +
   labs(title = sprintf("Transitions de profil entre le jour et la nuit (%s)", METHODE_REFERENCE),
-       subtitle = sprintf("Nombre de zones ; cadre noir : même profil jour et nuit (%.0f %% des zones changent)", 100 * mean(zj$change)),
+       subtitle = sprintf("Nombre de zones ; cadre noir : même profil jour et nuit\n%.1f %% des zones changent de profil", 100 * mean(zj$change)),
        x = "Profil de nuit", y = "Profil de jour") +
-  theme_projet() + theme(panel.grid = element_blank(), legend.position = "right")
-sauver_fig(p, "09_transitions", 8, 5.5)
+  theme_projet() + theme(panel.grid = element_blank(), legend.position = "right",
+                         axis.text.x = element_text(size = 9, hjust = .5),
+                         axis.text.y = element_text(size = 10))
+sauver_fig(p, "09_transitions", 11, 7)
 
 # ---- 5. Classement MSS ------------------------------------------------------------------------------------------------------------------------------------
 top <- zj |> arrange(rang_MSS) |> head(15) |> mutate(nom = sprintf("%s (%s)", zone, borough))
@@ -124,16 +131,18 @@ fiche_zone <- function(id) {
   vj <- g(scaled, "jour"); vn <- g(scaled, "nuit"); oj <- g(profils, "jour"); on <- g(profils, "nuit")
   df <- tibble(variable = vars, z_jour = unlist(vj[vars]), z_nuit = unlist(vn[vars]),
                val_jour = unlist(oj[vars]), val_nuit = unlist(on[vars])) |>
-    mutate(contrib = (z_nuit - z_jour)^2 / sum((z_nuit - z_jour)^2),
+    mutate(delta2 = (z_nuit - z_jour)^2,
+           contrib = if (sum(delta2) > 0) delta2 / sum(delta2) else rep(0, length(delta2)),
            etiq = sprintf("%s\njour %s | nuit %s", ETIQ_VAR[variable], fmt_val(variable, val_jour), fmt_val(variable, val_nuit)),
-           principal = contrib == max(contrib))
+           principal = contrib > 0 & contrib == max(contrib))
   df$etiq <- factor(df$etiq, levels = df$etiq[order(df$contrib)])
   xtxt <- max(df$z_jour, df$z_nuit) + .5     # colonne de texte a droite des points
-  prob <- if (!is.na(z$prob_max_jour)) sprintf(" (p = %.2f)", c(z$prob_max_jour, z$prob_max_nuit)) else c("", "")
-  sous <- sprintf("%s → %s%s le jour, %s%s la nuit  |  MSS = %.2f (rang %d sur %d)",
-                  z$borough, etiquette_cluster(z$cluster_jour, ref_noms, ref_pref), prob[1],
-                  etiquette_cluster(z$cluster_nuit, ref_noms, ref_pref), prob[2], z$MSS, z$rang_MSS, nrow(zj))
-  sous <- sub("^[^→]*→ ", "", sous)
+  prob <- ifelse(is.na(c(z$prob_max_jour, z$prob_max_nuit)), "",
+                 sprintf(" (p = %.2f)", c(z$prob_max_jour, z$prob_max_nuit)))
+  sous <- sprintf("Jour : %s%s\nNuit : %s%s\nMSS = %.2f (rang %d sur %d)",
+                  etiquette_cluster(z$cluster_jour, ref_noms, ref_pref), prob[1],
+                  etiquette_cluster(z$cluster_nuit, ref_noms, ref_pref), prob[2],
+                  z$MSS, z$rang_MSS, nrow(zj))
   p <- ggplot(df, aes(y = etiq)) +
     geom_vline(xintercept = 0, colour = "#cfcfcf") +
     geom_segment(aes(x = z_jour, xend = z_nuit, yend = etiq), colour = "#8a8a8a", linewidth = 1) +
@@ -146,9 +155,9 @@ fiche_zone <- function(id) {
     coord_cartesian(xlim = c(min(df$z_jour, df$z_nuit) - .3, xtxt + 2.8)) +
     labs(title = sprintf("Carte d'identité de mobilité : %s", z$zone), subtitle = sous,
          x = "Valeur standardisée (écarts-types par rapport à la moyenne des profils)", y = NULL,
-         caption = "Mesures observées en janvier 2025. Description des écarts mesurés, sans explication causale.") +
+         caption = "Mesures observées en janvier 2026. Description des écarts mesurés, sans explication causale.") +
     theme_projet()
-  sauver_fig(p, sprintf("09_fiche_zone_%03d", id), 9, 4.8)
+  sauver_fig(p, sprintf("09_fiche_zone_%03d", id), 10.5, 6.2)
   invisible(p)
 }
 

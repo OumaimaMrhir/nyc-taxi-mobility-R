@@ -17,15 +17,19 @@ fit_em <- readRDS(file.path(OUT_DIR, "modele_EM.rds")); fit_db <- readRDS(file.p
 stopifnot(identical(em$id_profil, scaled$id_profil), identical(db$id_profil, scaled$id_profil))
 lab_em <- em$cluster_EM; lab_db <- db$cluster_DBSCAN
 reg <- lab_db != 0                                       # points regroupes par DBSCAN
+if (!any(reg)) warning("DBSCAN : aucun point regroupe ; metriques partielles non definies.")
 
 profils <- lire_csv("zone_profiles.csv") |> mutate(id_profil = paste0(PULocationID, "_", periode))
 svc <- profils$service_zone[match(scaled$id_profil, profils$id_profil)]
 svc[is.na(svc)] <- "inconnu"
 
-f3 <- function(x) ifelse(is.na(x), "n/a", sprintf("%.3f", x))
-ind <- function(lab, masque) list(sil = silhouette_moyenne(X[masque, , drop = FALSE], lab[masque]),
+f3 <- function(x) ifelse(length(x) == 0 || !is.finite(x), "n/a", sprintf("%.3f", x))
+ind <- function(lab, masque) {
+  if (sum(masque) < 2) return(list(sil = NA_real_, dbi = NA_real_, ch = NA_real_))
+  list(sil = silhouette_moyenne(X[masque, , drop = FALSE], lab[masque]),
                                   dbi = indice_davies_bouldin(X[masque, , drop = FALSE], lab[masque]),
                                   ch  = indice_calinski_harabasz(X[masque, , drop = FALSE], lab[masque]))
+}
 tout <- rep(TRUE, n)
 em_tout <- ind(lab_em, tout); em_reg <- ind(lab_em, reg); db_reg <- ind(lab_db, reg)
 
@@ -41,7 +45,11 @@ boot <- bind_rows(lapply(seq_len(B_BOOT), function(b) {
 ecrire_csv(boot, "stabilite_bootstrap.csv")
 
 # ---- Table comparative ------------------------------------------------------------------------------------------------------
-ext <- function(lab, masque) adjustedRandIndex(lab[masque], svc[masque])
+ext <- function(lab, masque) if (sum(masque) > 1) adjustedRandIndex(lab[masque], svc[masque]) else NA_real_
+ari_commun <- if (sum(reg) > 1) adjustedRandIndex(lab_em[reg], lab_db[reg]) else NA_real_
+nmi_commun <- if (sum(reg) > 1) nmi(lab_em[reg], lab_db[reg]) else NA_real_
+nmi_em_svc <- if (sum(reg) > 1) nmi(lab_em[reg], svc[reg]) else NA_real_
+nmi_db_svc <- if (sum(reg) > 1) nmi(lab_db[reg], svc[reg]) else NA_real_
 comp <- tibble::tribble(
   ~indicateur, ~EM, ~DBSCAN, ~note,
   "Nombre de clusters", as.character(length(unique(lab_em))), as.character(length(setdiff(unique(lab_db), 0))), "DBSCAN : hors bruit",
@@ -58,11 +66,11 @@ comp <- tibble::tribble(
     f3(mean(boot$EM, na.rm = TRUE)), f3(mean(boot$DBSCAN, na.rm = TRUE)), "moyenne sur les tirages reussis ; DBSCAN : le bruit compte comme un groupe",
   "Stabilite : tirages ou l'ajustement echoue", sprintf("%d / %d", sum(is.na(boot$EM)), B_BOOT), sprintf("%d / %d", sum(is.na(boot$DBSCAN)), B_BOOT),
     "un echec EM signale un modele fragile (groupe trop petit, covariance singuliere)",
-  "ARI EM / DBSCAN (points regroupes)", f3(adjustedRandIndex(lab_em[reg], lab_db[reg])), "(idem)", "accord entre les deux partitions",
-  "NMI EM / DBSCAN (points regroupes)", f3(nmi(lab_em[reg], lab_db[reg])), "(idem)", "",
+  "ARI EM / DBSCAN (points regroupes)", f3(ari_commun), "(idem)", "accord entre les deux partitions",
+  "NMI EM / DBSCAN (points regroupes)", f3(nmi_commun), "(idem)", "",
   "Validation externe : ARI avec service_zone", f3(ext(lab_em, tout)), f3(ext(lab_db, reg)), "service_zone non utilisee pour l'entrainement ; DBSCAN hors bruit",
   "Validation externe : ARI avec service_zone (points regroupes)", f3(ext(lab_em, reg)), f3(ext(lab_db, reg)), "meme population",
-  "Validation externe : NMI avec service_zone (points regroupes)", f3(nmi(lab_em[reg], svc[reg])), f3(nmi(lab_db[reg], svc[reg])), "",
+  "Validation externe : NMI avec service_zone (points regroupes)", f3(nmi_em_svc), f3(nmi_db_svc), "",
   "Interpretabilite", "voir 05_EM_profils.png", "voir 06_DBSCAN_profils.png", "lecture a faire a la main, a discuter dans le rapport")
 ecrire_csv(comp, "comparaison_EM_DBSCAN.csv")
 ecrire_md(comp, file.path(OUT_DIR, "comparaison_EM_DBSCAN.md"))

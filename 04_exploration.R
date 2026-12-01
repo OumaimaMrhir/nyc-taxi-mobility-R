@@ -61,12 +61,21 @@ ecarts <- bind_rows(lapply(VARIABLES_CANDIDATES, function(v) {
 }))
 ecrire_csv(ecarts, "ecarts_jour_nuit.csv")
 
-# ---- 5. Selection des variables : elimination des redondances excessives ---------------------------
-cabs <- abs(cm); retenues <- VARIABLES_CANDIDATES
-motif <- setNames(rep("retenue", length(retenues)), retenues)
+# ---- 5. Selection des variables : eliminer d'abord les variables constantes ------------------------
+# Une variable constante a un ecart type nul et provoque des NA dans scale().
+variances_initiales <- vapply(fiables[VARIABLES_CANDIDATES], sd, numeric(1), na.rm = TRUE)
+variables_valides <- names(variances_initiales)[is.finite(variances_initiales) & variances_initiales > 1e-12]
+if (length(variables_valides) < 2) stop("Pas assez de variables non constantes pour le clustering.")
+if (length(variables_valides) < MIN_VARIABLES)
+  warning("Moins de MIN_VARIABLES variables exploitables apres elimination des constantes.")
+
+cabs <- abs(cm); retenues <- variables_valides
+motif <- setNames(rep("retiree : variance nulle", length(VARIABLES_CANDIDATES)), VARIABLES_CANDIDATES)
+motif[retenues] <- "retenue"
 repeat {
   sub <- cabs[retenues, retenues, drop = FALSE]; diag(sub) <- 0
-  if (length(retenues) <= MIN_VARIABLES || max(sub) <= SEUIL_CORR) break
+  sub[!is.finite(sub)] <- 0
+  if (length(retenues) <= min(MIN_VARIABLES, length(variables_valides)) || max(sub) <= SEUIL_CORR) break
   idx <- which(sub == max(sub), arr.ind = TRUE)[1, ]
   a <- rownames(sub)[idx[1]]; b <- colnames(sub)[idx[2]]
   retire <- if (mean(sub[a, ]) >= mean(sub[b, ])) a else b
@@ -75,6 +84,7 @@ repeat {
   retenues <- setdiff(retenues, retire)
 }
 sub <- cabs[retenues, retenues, drop = FALSE]; diag(sub) <- 0
+sub[!is.finite(sub)] <- 0
 if (length(retenues) <= MIN_VARIABLES && max(sub) > SEUIL_CORR)
   message(sprintf("ATTENTION : redondance residuelle (|r| max = %.2f entre variables retenues) : %d variables conservees (MIN_VARIABLES). A discuter dans le rapport.",
                   max(sub), length(retenues)))
@@ -87,7 +97,9 @@ Xt <- X
 for (v in names(transfo)[transfo == "log1p"]) Xt[[v]] <- log1p(X[[v]])
 asym_apres <- vapply(Xt, asymetrie, numeric(1))
 mu <- colMeans(Xt); sdv <- apply(Xt, 2, sd)
+if (any(!is.finite(sdv) | sdv <= 1e-12)) stop("Une variable transformee est constante. Revoir la selection.")
 Z <- as.data.frame(scale(Xt))
+if (any(!is.finite(as.matrix(Z)))) stop("La standardisation a cree des valeurs non finies.")
 
 tab_var <- tibble(variable = VARIABLES_CANDIDATES, statut = ifelse(VARIABLES_CANDIDATES %in% retenues, "retenue", "retiree"),
                   motif = unname(motif[VARIABLES_CANDIDATES])) |>
