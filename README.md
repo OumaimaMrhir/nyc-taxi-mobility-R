@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # URBIPULSE — Urban Mobility Intelligence
 
@@ -20,7 +20,7 @@ De 3,7 millions de courses à des signatures de mobilité explicables.
 
 [**Découvrir le dashboard**](#urbipulse--le-prototype-interactif) · [Guide du dashboard](README_URBIPULSE.md)
 
-<img src="docs/screenshots/urbipulse-dashboard.webp" alt="Capture réelle de la page d’accueil URBIPULSE : navigation, slogan et indicateurs de mobilité" width="1100">
+![URBIPULSE Dashboard](./docs/screenshots/urbipulse-dashboard.webp)
 
 *Capture réelle du prototype R Shiny exécuté localement — NYC TLC, janvier 2026.*
 
@@ -614,3 +614,4 @@ nyc-taxi-mobility-R/
 **Des données brutes aux connaissances territoriales : qualité, interprétabilité et reproductibilité.**
 
 </div>
+
