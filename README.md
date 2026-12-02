@@ -1,8 +1,10 @@
 <div align="center">
 
-# 🚕 NYC Taxi Mobility Intelligence
+# URBIPULSE — Urban Mobility Intelligence
 
-### De 3,7 millions de courses à une cartographie des signatures de mobilité urbaine
+### Every city has a pulse. We make it visible.
+
+De 3,7 millions de courses à des signatures de mobilité explicables.
 
 **Data Engineering · Fouille de données · Clustering · Analyse spatio-temporelle**
 
@@ -16,13 +18,40 @@
 
 [Présentation](#1-contexte-et-problématique) · [Données](#2-description-et-pertinence-des-données) · [Pipeline](#3-architecture-du-pipeline) · [Résultats](#6-résultats-des-classifications) · [Robustesse](#8-analyse-de-sensibilité) · [Exécution](#9-installation-et-reproduction-complète-du-projet)
 
-<img src="figures/09_carte_EM.png" alt="Cartographie des profils EM de jour et de nuit" width="850">
+[**Découvrir le dashboard**](#urbipulse--le-prototype-interactif) · [Guide du dashboard](README_URBIPULSE.md)
 
-*Une typologie de mobilité construite à partir de données réelles de taxis jaunes.*
+<img src="docs/screenshots/urbipulse-dashboard.webp" alt="Capture réelle de la page d’accueil URBIPULSE : navigation, slogan et indicateurs de mobilité" width="1100">
+
+*Capture réelle du prototype R Shiny exécuté localement — NYC TLC, janvier 2026.*
 
 </div>
 
 ---
+
+## URBIPULSE — Le prototype interactif
+
+URBIPULSE transforme les résultats de fouille de données en un observatoire interactif de la mobilité urbaine. Le prototype s’appuie sur les résultats agrégés du pipeline R et le modèle EM entraîné, sans recharger les millions de courses à chaque ouverture.
+
+| Pilier | Valeur apportée |
+|---|---|
+| **Data Trust** | Qualifier les données et rendre les exclusions traçables. |
+| **Mobility DNA** | Explorer les signatures territoriales issues du clustering. |
+| **PulseShift** | Mesurer les changements jour/nuit et décomposer le MSS. |
+| **PulseView** | Rendre les résultats accessibles par une interface interactive. |
+
+Le dashboard V2 propose neuf onglets : Accueil, Data Trust, Exploration, PulseDiscovery, Mobility DNA, PulseShift, Simulateur, PulseTrust et Galerie. Les usages décisionnels restent exploratoires : le prototype ne prédit pas la demande future et ne démontre pas de causalité.
+
+### Lancer le dashboard localement
+
+Depuis la racine du dépôt, après installation de R :
+
+```powershell
+Rscript install_dashboard.R
+Rscript test_urbipulse.R
+Rscript 11_dashboard.R
+```
+
+Ouvrir ensuite [http://127.0.0.1:3838](http://127.0.0.1:3838). Le snapshot agrégé fourni dans `dashboard/data/` doit être présent, y compris le modèle EM pour le simulateur. La capture ci-dessus confirme l’affichage de l’accueil ; les autres fonctionnalités doivent être testées localement. Voir le [guide technique](README_URBIPULSE.md).
 
 ## Résumé des résultats
 
@@ -312,7 +341,7 @@ Si `Rscript` n'est pas reconnu, ajouter le dossier `bin` de l'installation R au 
 ### 9.2 Récupérer le code source
 
 ```powershell
-git clone https://github.com/OumaimaMrhir/nyc-taxi-mobility-R.git
+git clone -b feature/mobility-analysis https://github.com/kacemchayma/nyc-taxi-mobility-R.git
 cd nyc-taxi-mobility-R
 ```
 
@@ -529,6 +558,12 @@ nyc-taxi-mobility-R/
 ├── 08_jour_nuit.R            # Transitions et MSS
 ├── 09_visualisations.R       # Cartes et fiches
 ├── 10_sensibilite.R          # Robustesse
+├── 11_dashboard.R            # Lancement du prototype Shiny
+├── install_dashboard.R       # Dépendances du dashboard
+├── test_urbipulse.R          # Validation du snapshot
+├── dashboard/               # Application, données agrégées et galerie
+├── docs/screenshots/         # Capture réelle du dashboard
+├── README_URBIPULSE.md       # Guide du dashboard
 ├── config.R                  # Paramètres centralisés
 ├── utils.R                   # Fonctions communes
 ├── run_all.R                 # Orchestration 01–09
@@ -573,7 +608,7 @@ nyc-taxi-mobility-R/
 
 <div align="center">
 
-**NYC Taxi Mobility Intelligence**  
+**URBIPULSE — Urban Mobility Intelligence**  
 *Université de Lorraine — Master 2 IDEAL — Fouille de données avancée*
 
 **Des données brutes aux connaissances territoriales : qualité, interprétabilité et reproductibilité.**
