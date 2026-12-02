@@ -1,25 +1,31 @@
-# Donnees sources
-data/
-data_test/
+# ==========================================
+# URBIPULSE - Urban Mobility Intelligence
+# ==========================================
+
+# Donnees sources volumineuses
+/data/
+/data_test/
 
 # Fichiers volumineux
 *.parquet
 *.rds
 *.RData
+*.zip
 
 # Resultats des tests
-outputs_test/
-figures_test/
+/outputs_test/
+/figures_test/
 
-# Sauvegardes
+# Sauvegardes intermediaires
 *.bak
-sensibilite/reference_30_outputs/
-sensibilite/reference_30_figures/
+/sensibilite/reference_30_outputs/
+/sensibilite/reference_30_figures/
 
 # Environnement R
 .Rhistory
 .Rproj.user/
 .Ruserdata
+.RDataTmp
 
 # Journaux
 *.log
@@ -28,3 +34,19 @@ sensibilite/reference_30_figures/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Anciennes versions du README
+/README_F.md
+/README_complet.md
+
+# ==========================================
+# URBIPULSE - Dashboard dependencies
+# ==========================================
+
+# Autoriser les donnees agregees du dashboard
+!/dashboard/data/
+!/dashboard/data/*.csv
+!/dashboard/data/*.geojson
+
+# Autoriser le modele EM du simulateur
+!/dashboard/data/modele_EM.rds

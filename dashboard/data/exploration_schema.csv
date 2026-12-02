@@ -1,0 +1,10 @@
+colonne,type,n_na,pct_na
+VendorID,integer,0,0
+tpep_pickup_datetime,POSIXct,0,0
+tpep_dropoff_datetime,POSIXct,0,0
+passenger_count,integer,1088058,29.21
+trip_distance,numeric,0,0
+PULocationID,integer,0,0
+DOLocationID,integer,0,0
+fare_amount,numeric,0,0
+total_amount,numeric,0,0

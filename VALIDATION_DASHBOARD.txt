@@ -1,0 +1,12 @@
+VALIDATION DES DONNÉES — contrôles indépendants Python
+Source : outputs.zip, comparaison_sensibilite.csv, taxi_zones.zip
+
+Profils : 526 ; fiables : 458 ; zones comparables : 224 ; transitions : 98
+Jointures sur id_profil : 458 clés uniques concordantes (ACP, EM, DBSCAN).
+Erreur maximale de reconstruction des scores standardisés : 4.44e-15
+Erreur maximale de reconstruction du MSS (224 zones, arrondi CSV) : 0.00004999
+Géométries : 263 ; valides : 263; toutes les zones comparables sont cartographiables.
+Modèle RDS : copie binaire identique à l’archive ; SHA-256 2e75dfb94bf5776485368064c60d43765e70298f0f5011566fa2d972639f185e
+Contrôles de cohérence des données : PASS.
+R / Shiny indisponible dans cet environnement : analyse syntaxique R, test de prédiction et rendu navigateur NON EXÉCUTÉS.
+Exécuter Rscript test_dashboard.R avant soutenance.

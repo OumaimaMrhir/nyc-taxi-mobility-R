@@ -1,0 +1,6 @@
+variable,statut,motif,asymetrie_avant,transformation,asymetrie_apres,moyenne_apres_transfo,ecart_type_apres_transfo
+trajets_par_heure,retenue,retenue,2.686,log1p,0.956,1.7333198902428189,1.504885828207706
+distance_moyenne_km,retiree,retiree : |r| = 0.98 avec taux_trajets_longs,NA,NA,NA,NA,NA
+duree_moyenne_min,retenue,retenue,0.804,aucune,0.804,26.809158361719522,10.434741743840629
+taux_trajets_longs,retenue,retenue,0.216,aucune,0.216,0.3730229720386183,0.2134748323259616
+diversite_destinations,retenue,retenue,-0.73,aucune,-0.73,0.7450732786973827,0.07096449313402857

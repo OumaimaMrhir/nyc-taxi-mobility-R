@@ -1,0 +1,9 @@
+regle,critere,n_avant,n_supprimes,pct_du_total_initial,n_apres
+Valeurs manquantes (colonnes utilisees),"pickup, dropoff, distance, zones non manquants",3724889,0,0,3724889
+Periode etudiee,depart entre le 01/01/2026 et le 31/01/2026,3724889,8992,0.241,3715897
+Coherence temporelle,arrivee strictement apres le depart,3715897,44975,1.207,3670922
+Duree plausible,entre 1 min et 180 min,3670922,40354,1.083,3630568
+Distance plausible,> 0 et < 100 miles,3630568,98514,2.645,3532054
+Vitesse moyenne plausible,< 100 km/h,3532054,563,0.015,3531491
+Zones valides,"zones dans la table de correspondance, hors 264 et 265",3531491,22985,0.617,3508506
+Doublons exacts,"lignes strictement identiques (9 colonnes), 1re occurrence conservee",3508506,0,0,3508506
