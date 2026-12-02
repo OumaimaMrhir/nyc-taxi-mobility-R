@@ -1,0 +1,11 @@
+Contrôles indépendants :
+526 profils possibles, 458 fiables, 224 zones, 98 transitions.
+3 724 889 courses initiales, 3 508 506 conservées ; journal réconcilié.
+Somme des courses par profil = volume nettoyé.
+Jointures ACP / EM / DBSCAN : identifiants concordants.
+MSS recalculé : erreur absolue maximale 0.00004999 (arrondi).
+Tous les fichiers de données originaux sont identiques octet pour octet.
+20 figures originales archivées, identiques octet pour octet.
+55 identifiants de sorties UI associés à un serveur, 2 exports CSV.
+Contrôle statique des délimiteurs R OK.
+Exécution R/Shiny non réalisée : R absent de l’environnement. Tester localement avec test_urbipulse.R.

@@ -1,0 +1,6 @@
+cluster_EM,n_profils,pct_profils_jour,trajets_median,trajets_par_heure,duree_moyenne_min,taux_trajets_longs,diversite_destinations
+1,23,43.5,1701,29.905,26.794,0.54,0.772
+2,142,26.8,176,0.478,27.573,0.478,0.688
+3,80,48.8,31246,90.174,14.392,0.063,0.701
+4,64,40.6,4010,16.546,20.132,0.251,0.783
+5,149,80.5,787,2.693,35.618,0.466,0.803
